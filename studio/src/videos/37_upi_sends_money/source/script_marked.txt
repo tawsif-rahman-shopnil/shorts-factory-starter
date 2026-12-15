@@ -1,0 +1,19 @@
+[chai] চা-এর জন্য 10 টাকা pay করলেন। মাত্র কয়েক সেকেন্ডে,
+[relay] আলাদা আলাদা কয়েকটা system নিজেদের মধ্যে কথা বলে ফেলল।
+[gap] দেখা যাক, "Pay" চাপা থেকে "Success" পর্যন্ত কী হয়।
+[scan] ধাপ এক: আপনি QR scan করলেন। App
+[payee] জেনে গেল দোকানির UPI ID।
+[pin] ধাপ দুই: আপনি UPI PIN দিলেন। এটা
+[sealed] encrypt হয়ে যায়, app নিজেও আপনার PIN পড়তে পারে না।
+[request] ধাপ তিন: আপনার app request পাঠায় NPCI-এর কাছে।
+[switchboard] NPCI হল UPI চালানো সংস্থা, এক বিশাল switchboard-এর মতো।
+[debitOrder] ধাপ চার: NPCI আপনার bank-কে বলে, "এই account থেকে 10 টাকা কাটো।"
+[debit] Bank PIN আর balance check করে, টাকা কাটে।
+[creditOrder] ধাপ পাঁচ: NPCI দোকানির bank-কে বলে,
+[credit] "এই account-এ 10 টাকা জমা করো।"
+[receipt] ধাপ ছয়: দু'দিকেই confirmation। আপনার phone বলে "Success",
+[speaker] দোকানির speaker বলে "10 টাকা received"।
+[seconds] সবটা হয় real time-এ, সাধারণত কয়েক সেকেন্ডে।
+[launch] 2016 সালে চালু হওয়া এই system আজ প্রতি মাসে অগুনতি লেনদেন সামলায়।
+[remember] তাই পরের বার "Payment successful" শুনলে মনে রাখবেন…
+[saucer] এক কাপ চা-এর জন্য, এক মুহূর্তে, একটা পুরো দেশের আর্থিক system কাজ করেছে।

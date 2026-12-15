@@ -1,0 +1,82 @@
+2026-12-13 07:16:05 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 707 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:16:23 voice: wrote inbox/23.mp3 (890714 bytes, md5 9030fc74e9373f0589f3db92729b5334) in 18s, timestamps yes
+2026-12-13 08:19:10 ingest: running
+2026-12-13 08:19:10 ingest: voice.mp3 mp3 44100 Hz 1 ch 55.600 s md5 9030fc74e9373f0589f3db92729b5334
+2026-12-13 08:19:10 ingest: ok
+2026-12-13 08:19:10 align: running
+2026-12-13 08:19:10 align (elevenlabs_tts): 116 words, 51 captions, 0 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:10 align: ok
+2026-12-13 08:19:10 plan: running
+2026-12-13 08:19:10 headless: claude -p for plan
+2026-12-13 08:19:12 headless plan: exit 1 in 2s session 2c204b0c-9853-4fbd-a3f1-e612347f8d5d -> 20261213-081912_plan.json
+2026-12-13 08:19:12 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 22:23:38 plan: running
+2026-12-14 22:23:38 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 22:25:55 plan: running
+2026-12-14 22:25:55 plan: ok
+2026-12-14 22:26:00 headless plan: exit 0 in 142s session 01a2755d-ea7b-76d0-9f22-c578a7cefcb8 -> 20261214-222600_plan.jsonl
+2026-12-14 22:26:00 build: running
+2026-12-14 22:26:00 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 22:46:50 build: running
+2026-12-14 22:46:50 build: ok
+2026-12-14 22:46:55 headless build: exit 0 in 1255s session 01a27560-13f1-7eb1-8698-83091d66f66d -> 20261214-224655_build.jsonl
+2026-12-14 22:46:55 gates: running
+2026-12-14 22:48:14 gates: 49 hard, 0 warnings, 123 probe stills -> gates_report.md
+2026-12-14 22:48:14 FAIL gates: 49 hard gate failures (COPLANAR) - see jobs/23_cant_tickle_yourself/gates_report.md; back to build
+2026-12-14 22:48:14 gates failed: headless build fix 1
+2026-12-14 22:48:14 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 22:49:49 build: running
+2026-12-14 22:49:49 build: ok
+2026-12-14 22:49:49 gates: running
+2026-12-14 22:49:49 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/55149.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/55149.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 22:52:37 headless build: exit 0 in 263s session 01a27574-6edd-74b0-88e7-d3f0ca6c6656 -> 20261214-225237_build.jsonl
+2026-12-14 22:52:37 gates: running
+2026-12-14 22:53:53 gates: 0 hard, 0 warnings, 123 probe stills -> gates_report.md
+2026-12-14 22:53:53 gates: ok
+2026-12-14 22:53:53 stills: running
+2026-12-14 22:54:10 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 22:56:41 stills: running
+2026-12-14 22:56:41 stills: ok
+2026-12-14 22:56:46 headless stills: exit 0 in 156s session 01a27579-dd7c-7df1-bb66-50dada9ff227 -> 20261214-225646_stills.jsonl
+2026-12-14 22:56:46 render: running
+2026-12-14 22:56:48 render: 1668 frames, 0 kept, 1668 to render (first render)
+2026-12-14 22:57:48 render: 1668 frames in 1.0 min (1663 frames/min, 10 workers)
+2026-12-14 22:57:48 render: ok
+2026-12-14 22:57:48 mux: running
+2026-12-14 22:58:10 mux: AUDIO  PASS  1 audio stream (mp3), 2130/2130 packets identical to the voice, decoded PCM identical (md5 fde9192626c1d9189d1b83caae97fc48)
+2026-12-14 22:58:10 mux: LENGTH PASS  video 55.6 s (1668 frames) vs voice 55.6 s: 0.0 frames
+2026-12-14 22:58:10 mux: ok
+2026-12-14 22:58:10 qa: running
+2026-12-14 22:58:16 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-14 23:00:24 qa: running
+2026-12-14 23:00:24 qa: ok
+2026-12-14 23:00:29 headless qa: exit 0 in 133s session 01a2757d-9edb-7ce1-8419-f625b0eb191c -> 20261214-230029_qa.jsonl
+2026-12-14 23:00:29 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-14 23:01:20 seo: running
+2026-12-14 23:01:20 seo: title "নিজেকে কাতুকুতু দিলে সুড়সুড়ি লাগে না কেন?" (43 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-14 23:01:20 seo: ok
+2026-12-14 23:01:23 headless seo: exit 0 in 54s session 01a2757f-a4fd-7cb1-949f-79a8d188acca -> 20261214-230123_seo.jsonl
+2026-12-14 23:01:23 deliver: running
+2026-12-14 23:01:25 deliver: deliver/23_cant_tickle_yourself
+2026-12-14 23:01:25 deliver: ok

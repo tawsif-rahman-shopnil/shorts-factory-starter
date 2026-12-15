@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-15 04:38:34",
+  "inputs": {
+    "words.json": "c3733c1ebd1ce3bdcc0970be13a4718a",
+    "script.txt": "b94d5667902b45a691529f135b7b1e00",
+    "plan.md": "ed9656de62680aec726d51ce73bc6d55"
+  },
+  "outputs": {
+    "beats": 16,
+    "story": "34_mosquitoes_find_dark"
+  },
+  "note": ""
+}

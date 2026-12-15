@@ -1,0 +1,166 @@
+{
+ "mp4": "fff685a64b38c2f610da1c644b9314ea",
+ "hard": [],
+ "warn": [
+  [
+   "SHIMMER",
+   82,
+   "8 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   204,
+   "12 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   266,
+   "12 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   267,
+   "10 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   269,
+   "8 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   309,
+   "6 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1294,
+   "17 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1295,
+   "25 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1296,
+   "28 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1297,
+   "24 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1298,
+   "18 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1299,
+   "16 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1300,
+   "12 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1301,
+   "6 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1302,
+   "9 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1303,
+   "11 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1304,
+   "16 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1305,
+   "21 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1306,
+   "22 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1307,
+   "24 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1308,
+   "17 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1309,
+   "13 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1310,
+   "8 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1312,
+   "11 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1313,
+   "13 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1314,
+   "18 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1701,
+   "8 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1705,
+   "17 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ]
+ ],
+ "info": {
+  "audio": {
+   "packets_identical": 2191,
+   "voice_packets": 2191,
+   "pcm_md5_mp4": "80f92f32941c59f8772b887da9aaf0c1",
+   "video_s": 57.2,
+   "voice_s": 57.2,
+   "end_diff_frames": 0.0,
+   "frames": 1716
+  },
+  "sync_ms": {
+   "max_abs": 13.7,
+   "mean": 0.7
+  },
+  "loudness": {
+   "lufs": -17.5,
+   "peak_dbfs": -0.3
+  }
+ },
+ "sheet": "bf728d0d5816f9e9d01330f75726a8f8"
+}

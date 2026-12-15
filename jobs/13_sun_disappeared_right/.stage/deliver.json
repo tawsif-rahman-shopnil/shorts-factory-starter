@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-14 17:04:57",
+  "inputs": {
+    "mp4": "3869fdaea2aa06ec2becfa57c4390b8a",
+    "seo.json": "49574e4fa2c1d9a71a86f5923c44fe23",
+    "qa.json": "f8ed5da8234caec0afc8a3f37a57f38e",
+    "timeline": "dd02877774a6b58e48e5c59fed017c3a",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/13_sun_disappeared_right/13_sun_disappeared_right.mp4",
+    "mp4": "3869fdaea2aa06ec2becfa57c4390b8a"
+  },
+  "note": ""
+}

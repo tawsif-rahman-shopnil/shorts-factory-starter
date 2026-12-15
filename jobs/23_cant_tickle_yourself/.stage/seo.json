@@ -1,0 +1,16 @@
+{
+  "stage": "seo",
+  "ok": true,
+  "at": "2026-12-14 23:01:20",
+  "inputs": {
+    "seo_draft.json": "093c47e9d4cdb85bc262c13508763e39",
+    "script.txt": "50c5fd453784d08b6d8c5a1ab584d30b",
+    "seo_base.json": "f84e2e5f3ee550d25625fd9cb6e5e3e3",
+    "seo_check.py": "0e0324ceb5304dccf60230a381b5907a"
+  },
+  "outputs": {
+    "seo.json": "0dfa70945ee2edb4b2af56f7fda2d14f",
+    "warnings": 0
+  },
+  "note": ""
+}

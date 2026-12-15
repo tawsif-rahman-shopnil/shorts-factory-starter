@@ -1,0 +1,51 @@
+2026-12-13 07:18:31 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 734 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:18:48 voice: wrote inbox/30.mp3 (916209 bytes, md5 b48fa271225b67c6fc3c2633b35e05cf) in 17s, timestamps yes
+2026-12-13 08:19:22 ingest: running
+2026-12-13 08:19:22 ingest: voice.mp3 mp3 44100 Hz 1 ch 57.200 s md5 b48fa271225b67c6fc3c2633b35e05cf
+2026-12-13 08:19:22 ingest: ok
+2026-12-13 08:19:22 align: running
+2026-12-13 08:19:22 align (elevenlabs_tts): 123 words, 48 captions, 3 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:22 align: ok
+2026-12-13 08:19:22 plan: running
+2026-12-13 08:19:22 headless: claude -p for plan
+2026-12-13 08:19:24 headless plan: exit 1 in 2s session e5b13ab0-e49b-4f92-be9e-ac7819ce2fcc -> 20261213-081924_plan.json
+2026-12-13 08:19:24 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-15 02:28:42 plan: running
+2026-12-15 02:28:42 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-15 02:31:42 plan: running
+2026-12-15 02:31:42 plan: ok
+2026-12-15 02:31:46 headless plan: exit 0 in 184s session 01a2763e-4527-7ed2-bc19-357d4eba5684 -> 20261215-023146_plan.jsonl
+2026-12-15 02:31:46 build: running
+2026-12-15 02:31:46 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 02:50:21 build: running
+2026-12-15 02:50:21 build: ok
+2026-12-15 02:50:27 headless build: exit 0 in 1120s session 01a27641-15d1-7712-99c3-c3421246b8cc -> 20261215-025027_build.jsonl
+2026-12-15 02:50:27 gates: running
+2026-12-15 02:51:38 gates: 0 hard, 3 warnings, 119 probe stills -> gates_report.md
+2026-12-15 02:51:38 gates: ok
+2026-12-15 02:51:38 stills: running
+2026-12-15 02:51:54 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 02:53:01 stills: running
+2026-12-15 02:53:01 stills: ok
+2026-12-15 02:53:04 headless stills: exit 0 in 70s session 01a27653-83c1-7541-a940-5a08a563e37a -> 20261215-025304_stills.jsonl
+2026-12-15 02:53:04 render: running
+2026-12-15 02:53:06 render: 1716 frames, 0 kept, 1716 to render (first render)
+2026-12-15 02:54:06 render: 1716 frames in 1.0 min (1712 frames/min, 10 workers)
+2026-12-15 02:54:06 render: ok
+2026-12-15 02:54:06 mux: running
+2026-12-15 02:54:25 mux: AUDIO  PASS  1 audio stream (mp3), 2191/2191 packets identical to the voice, decoded PCM identical (md5 80f92f32941c59f8772b887da9aaf0c1)
+2026-12-15 02:54:25 mux: LENGTH PASS  video 57.2 s (1716 frames) vs voice 57.2 s: 0.0 frames
+2026-12-15 02:54:25 mux: ok
+2026-12-15 02:54:25 qa: running
+2026-12-15 02:54:31 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 02:56:08 qa: running
+2026-12-15 02:56:08 qa: ok
+2026-12-15 02:56:12 headless qa: exit 0 in 101s session 01a27655-e986-7342-b259-6d3520dbde9a -> 20261215-025612_qa.jsonl
+2026-12-15 02:56:12 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 02:56:54 seo: running
+2026-12-15 02:56:54 seo: title "খাওয়ার পরও পেট ডাকে কেন?" (25 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-15 02:56:54 seo: ok
+2026-12-15 02:56:57 headless seo: exit 0 in 46s session 01a27657-7305-7921-8587-1ac732338c6e -> 20261215-025657_seo.jsonl
+2026-12-15 02:56:57 deliver: running
+2026-12-15 02:56:59 deliver: deliver/30_stomach_growls_even
+2026-12-15 02:56:59 deliver: ok

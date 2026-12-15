@@ -1,0 +1,86 @@
+2026-12-13 07:13:37 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 770 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:13:58 voice: wrote inbox/16.mp3 (1165731 bytes, md5 2b9994b9d624f42d038c99b3db63750a) in 20s, timestamps yes
+2026-12-13 08:18:58 ingest: running
+2026-12-13 08:18:58 ingest: voice.mp3 mp3 44100 Hz 1 ch 72.800 s md5 2b9994b9d624f42d038c99b3db63750a
+2026-12-13 08:18:58 ingest: ok
+2026-12-13 08:18:58 align: running
+2026-12-13 08:18:58 align (elevenlabs_tts): 130 words, 55 captions, 1 CAPWIDE warnings, 0 notes
+2026-12-13 08:18:58 align: ok
+2026-12-13 08:18:58 plan: running
+2026-12-13 08:18:58 headless: claude -p for plan
+2026-12-13 08:18:59 headless plan: exit 1 in 2s session 4bc97f29-101b-4bfb-822e-cd13ec17725a -> 20261213-081859_plan.json
+2026-12-13 08:18:59 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 13:39:41 plan: running
+2026-12-14 13:39:41 headless: Google Antigravity (gemini-4-hydrogen-high) for plan
+2026-12-14 13:39:47 headless plan: exit 3 in 7s session 5bcfd316-7589-4d19-934e-8bb131773c41 -> 20261214-133947_plan.json
+2026-12-14 13:39:47 FAIL plan: Google Antigravity failed during plan (exit 3): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 167h15m31s.
+2026-12-14 18:12:26 plan: running
+2026-12-14 18:12:26 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 18:16:13 plan: running
+2026-12-14 18:16:13 plan: ok
+2026-12-14 18:16:17 headless plan: exit 0 in 231s session 01a27477-ed76-77b1-9ec0-dbb5086d5cbc -> 20261214-181617_plan.jsonl
+2026-12-14 18:16:17 build: running
+2026-12-14 18:16:17 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 18:34:29 build: running
+2026-12-14 18:34:29 build: ok
+2026-12-14 18:34:33 headless build: exit 0 in 1096s session 01a2747b-753b-7763-a471-3e7760990138 -> 20261214-183433_build.jsonl
+2026-12-14 18:34:33 gates: running
+2026-12-14 18:35:15 gates: 22 hard, 1 warnings, 65 probe stills -> gates_report.md
+2026-12-14 18:35:15 FAIL gates: 22 hard gate failures (OCCL) - see jobs/16_earth_had_rings/gates_report.md; back to build
+2026-12-14 18:35:15 gates failed: headless build fix 1
+2026-12-14 18:35:15 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 18:37:44 build: running
+2026-12-14 18:37:44 build: ok
+2026-12-14 18:37:44 gates: running
+2026-12-14 18:37:44 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/22646.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/22646.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 18:40:26 headless build: exit 0 in 311s session 01a2748c-d334-7ca2-801d-92fe8b940e75 -> 20261214-184026_build.jsonl
+2026-12-14 18:40:26 gates: running
+2026-12-14 18:41:04 gates: 0 hard, 1 warnings, 65 probe stills -> gates_report.md
+2026-12-14 18:41:04 gates: ok
+2026-12-14 18:41:04 stills: running
+2026-12-14 18:41:22 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 18:43:45 stills: running
+2026-12-14 18:43:45 stills: ok
+2026-12-14 18:43:51 headless stills: exit 0 in 148s session 01a27492-6d33-7012-82a0-d831fb759993 -> 20261214-184351_stills.jsonl
+2026-12-14 18:43:51 render: running
+2026-12-14 18:43:52 render: 2184 frames, 0 kept, 2184 to render (first render)
+2026-12-14 18:45:12 render: 2184 frames in 1.3 min (1630 frames/min, 10 workers)
+2026-12-14 18:45:12 render: ok
+2026-12-14 18:45:12 mux: running
+2026-12-14 18:45:41 mux: AUDIO  PASS  1 audio stream (mp3), 2788/2788 packets identical to the voice, decoded PCM identical (md5 82e5ff3601d04bc6c6804003cb088d27)
+2026-12-14 18:45:41 mux: LENGTH PASS  video 72.8 s (2184 frames) vs voice 72.8 s: 0.0 frames
+2026-12-14 18:45:41 mux: ok
+2026-12-14 18:45:41 qa: running
+2026-12-14 18:45:46 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-14 18:47:16 qa: running
+2026-12-14 18:47:16 qa: ok
+2026-12-14 18:47:20 headless qa: exit 0 in 93s session 01a27496-75ee-7cc3-bbff-5dbf41c1c7dc -> 20261214-184720_qa.jsonl
+2026-12-14 18:47:20 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-14 18:48:33 seo: running
+2026-12-14 18:48:33 seo: title "পৃথিবীরও যদি বলয় থাকত, কেমন দেখাত বাংলাদেশের আকাশ?" (51 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-14 18:48:33 seo: ok
+2026-12-14 18:48:36 headless seo: exit 0 in 77s session 01a27497-e107-78b0-9a94-15f9c6d42e9d -> 20261214-184836_seo.jsonl
+2026-12-14 18:48:37 deliver: running
+2026-12-14 18:48:39 deliver: deliver/16_earth_had_rings
+2026-12-14 18:48:39 deliver: ok

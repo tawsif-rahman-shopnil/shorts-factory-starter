@@ -1,0 +1,76 @@
+{
+  "aligner": "pauses",
+  "aligner_options": [
+    "pauses",
+    "whisper_local",
+    "elevenlabs_stt",
+    "elevenlabs_tts"
+  ],
+  "elevenlabs_stt_consent": false,
+  "whisper_model_dir": null,
+  "workers": null,
+  "headless": {
+    "claude": "claude",
+    "permission_mode": "acceptEdits",
+    "allowed_tools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "Bash(python3 *)",
+      "Bash(npx *)",
+      "Bash(node *)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(rtk *)",
+      "Bash(cd *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(grep *)",
+      "Bash(cp *)",
+      "Bash(mkdir *)",
+      "Bash(md5 *)",
+      "Bash(md5sum *)",
+      "Bash(echo *)",
+      "Bash(sed -n *)",
+      "Bash(find *)",
+      "Bash(.venv/bin/python *)"
+    ],
+    "model": null,
+    "timeout_s": 7200,
+    "gate_fixes": 2
+  },
+  "loud_warn_lufs": -20,
+  "prefer_tts_timestamps": true,
+  "tts": {
+    "consent": true,
+    "voice_id": "bAflOx3qWJ0dSskWpOUH",
+    "model_id": "eleven_v3",
+    "language_code": "bn",
+    "output_format": "mp3_44100_128",
+    "voice_settings": null,
+    "seed": null,
+    "max_chars_per_job": 2500
+  },
+  "youtube": {
+    "privacy": "private",
+    "language": "bn",
+    "made_for_kids": false,
+    "contains_synthetic_media": false,
+    "add_shorts_hashtag": true,
+    "footer": "",
+    "captions": true,
+    "caption_name": "বাংলা",
+    "category": {
+      "Real Story": "27",
+      "What If": "27",
+      "Why": "27",
+      "How": "27",
+      "_default": "27"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-14 23:01:25",
+  "inputs": {
+    "mp4": "e997b8629bf6b3d6415c220fe1de371b",
+    "seo.json": "0dfa70945ee2edb4b2af56f7fda2d14f",
+    "qa.json": "a9135ef48e246c5ba75888773a5a0801",
+    "timeline": "b0021f96286ffb4e2c53d40dcde24ceb",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/23_cant_tickle_yourself/23_cant_tickle_yourself.mp4",
+    "mp4": "e997b8629bf6b3d6415c220fe1de371b"
+  },
+  "note": ""
+}

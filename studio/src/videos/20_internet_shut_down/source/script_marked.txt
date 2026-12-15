@@ -1,0 +1,18 @@
+[wake] কাল সকালে ঘুম থেকে উঠলেন… আর আপনার phone কিছুই load করছে না।
+[whatif] এটা একটা hypothetical scenario। দেখা যাক 24 ঘণ্টায় কী হয়।
+[inbox] সকাল 7টা। WhatsApp-এ কোনো message নেই।
+[signal] আপনি ভাবছেন, শুধু আপনার net খারাপ। সকাল
+[chai] 9টা। চা-ওয়ালাকে UPI-তে pay করতে গেলেন…
+[cash] "Payment failed"। পকেটে cash? নেই।
+[ride] সকাল 10টা। Cab app খুলছে না। Maps চলছে না।
+[directions] রাস্তা জানতে মানুষকে জিজ্ঞেস করতে হচ্ছে।
+[office] দুপুর। অফিসে কাজ বন্ধ। Email, meeting, cloud file…
+[airport] সব থমকে। Airport-এ booking system-এ
+[bank] সমস্যা। Bank-এ লম্বা লাইন।
+[news] সন্ধে। খবর কোথায় পাবেন? মানুষ ছুটছে TV আর radio-র দিকে।
+[scroll] রাত। কোনো reels নেই। কোনো scrolling
+[pause] নেই। আর তখন অদ্ভুত একটা কিছু ঘটে…
+[family] পরিবার একসাথে বসে গল্প করতে শুরু করে।
+[globe] এমন পুরো global shutdown প্রায় অসম্ভব,
+[networks] কারণ internet অনেক আলাদা আলাদা network দিয়ে তৈরি। কিন্তু প্রশ্নটা থেকেই যায়…
+[question] Internet আমাদের জন্য… নাকি আমরা internet-এর জন্য?

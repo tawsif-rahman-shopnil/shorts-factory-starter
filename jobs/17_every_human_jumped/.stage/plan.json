@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 18:52:11",
+  "inputs": {
+    "words.json": "cc267e97f70832befb4670d8284aac08",
+    "script.txt": "d0485d90219a2915957a46056730506e",
+    "plan.md": "66d3ce7b90fff856dccafb62d006a5a0"
+  },
+  "outputs": {
+    "beats": 15,
+    "story": "17_every_human_jumped"
+  },
+  "note": ""
+}

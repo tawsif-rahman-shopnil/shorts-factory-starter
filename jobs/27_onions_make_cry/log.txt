@@ -1,0 +1,82 @@
+2026-12-13 07:17:30 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 749 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:17:47 voice: wrote inbox/27.mp3 (830527 bytes, md5 fbb1969693cddfaaeb1d5ba148eb20c5) in 17s, timestamps yes
+2026-12-13 08:19:17 ingest: running
+2026-12-13 08:19:17 ingest: voice.mp3 mp3 44100 Hz 1 ch 51.840 s md5 fbb1969693cddfaaeb1d5ba148eb20c5
+2026-12-13 08:19:17 ingest: ok
+2026-12-13 08:19:17 align: running
+2026-12-13 08:19:17 align (elevenlabs_tts): 122 words, 53 captions, 2 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:17 align: ok
+2026-12-13 08:19:17 plan: running
+2026-12-13 08:19:17 headless: claude -p for plan
+2026-12-13 08:19:19 headless plan: exit 1 in 2s session 2f9fefdb-2cff-436e-9e78-3b9356074e69 -> 20261213-081919_plan.json
+2026-12-13 08:19:19 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-15 00:52:54 plan: running
+2026-12-15 00:52:54 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-15 00:56:01 plan: running
+2026-12-15 00:56:01 plan: ok
+2026-12-15 00:56:05 headless plan: exit 0 in 191s session 01a275e6-904c-7352-b13c-c98cac9f7064 -> 20261215-005605_plan.jsonl
+2026-12-15 00:56:05 build: running
+2026-12-15 00:56:05 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 01:13:35 build: running
+2026-12-15 01:13:35 build: ok
+2026-12-15 01:13:38 headless build: exit 0 in 1054s session 01a275e9-7a95-7210-afa7-3760825984b7 -> 20261215-011338_build.jsonl
+2026-12-15 01:13:38 gates: running
+2026-12-15 01:14:56 gates: 7 hard, 2 warnings, 125 probe stills -> gates_report.md
+2026-12-15 01:14:56 FAIL gates: 7 hard gate failures (PROPVIS) - see jobs/27_onions_make_cry/gates_report.md; back to build
+2026-12-15 01:14:56 gates failed: headless build fix 1
+2026-12-15 01:14:56 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 01:18:27 build: running
+2026-12-15 01:18:27 build: ok
+2026-12-15 01:18:27 gates: running
+2026-12-15 01:18:27 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/74578.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/74578.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 01:21:18 headless build: exit 0 in 382s session 01a275fa-bf7f-7dc2-9faa-1a3c55a7aefe -> 20261215-012118_build.jsonl
+2026-12-15 01:21:18 gates: running
+2026-12-15 01:22:34 gates: 0 hard, 2 warnings, 125 probe stills -> gates_report.md
+2026-12-15 01:22:34 gates: ok
+2026-12-15 01:22:34 stills: running
+2026-12-15 01:22:50 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 01:24:53 stills: running
+2026-12-15 01:24:53 stills: ok
+2026-12-15 01:24:56 headless stills: exit 0 in 126s session 01a27601-f918-73d2-8ff1-bdb3443f3682 -> 20261215-012456_stills.jsonl
+2026-12-15 01:24:56 render: running
+2026-12-15 01:24:58 render: 1556 frames, 0 kept, 1556 to render (first render)
+2026-12-15 01:25:58 render: 1556 frames in 1.0 min (1553 frames/min, 10 workers)
+2026-12-15 01:25:58 render: ok
+2026-12-15 01:25:58 mux: running
+2026-12-15 01:26:19 mux: AUDIO  PASS  1 audio stream (mp3), 1986/1986 packets identical to the voice, decoded PCM identical (md5 ceb32e49e02ca3d00e091f799eae3af9)
+2026-12-15 01:26:19 mux: LENGTH PASS  video 51.8667 s (1556 frames) vs voice 51.84 s: 0.8 frames
+2026-12-15 01:26:19 mux: ok
+2026-12-15 01:26:19 qa: running
+2026-12-15 01:26:24 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 01:28:40 qa: running
+2026-12-15 01:28:40 qa: ok
+2026-12-15 01:28:44 headless qa: exit 0 in 140s session 01a27605-3f7e-7a30-b749-b9c9cf8c7aa4 -> 20261215-012844_qa.jsonl
+2026-12-15 01:28:44 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 01:30:13 seo: running
+2026-12-15 01:30:13 seo: title "পেঁয়াজ কাটলেই চোখে জল আসে কেন?" (31 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-15 01:30:13 seo: ok
+2026-12-15 01:30:18 headless seo: exit 0 in 94s session 01a27607-5f51-73b3-9dd7-bebc06033354 -> 20261215-013018_seo.jsonl
+2026-12-15 01:30:18 deliver: running
+2026-12-15 01:30:20 deliver: deliver/27_onions_make_cry
+2026-12-15 01:30:20 deliver: ok

@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 16:39:38",
+  "inputs": {
+    "words.json": "dbbab57fcdd2e0c2a4797dfff3862fb8",
+    "script.txt": "8963cf2a78f5c2f23dc1bd05d6eff750",
+    "plan.md": "043c39638d268428d631aca06f228d6d"
+  },
+  "outputs": {
+    "beats": 15,
+    "story": "13_sun_disappeared_right"
+  },
+  "note": ""
+}

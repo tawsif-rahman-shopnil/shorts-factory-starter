@@ -1,0 +1,55 @@
+2026-12-13 07:21:28 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 759 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:21:46 voice: wrote inbox/38.mp3 (968872 bytes, md5 de43492f0a690c2203899e15cc2f029d) in 17s, timestamps yes
+2026-12-13 08:19:37 ingest: running
+2026-12-13 08:19:37 ingest: voice.mp3 mp3 44100 Hz 1 ch 60.480 s md5 de43492f0a690c2203899e15cc2f029d
+2026-12-13 08:19:37 ingest: ok
+2026-12-13 08:19:37 align: running
+2026-12-13 08:19:37 align (elevenlabs_tts): 137 words, 57 captions, 0 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:37 align: ok
+2026-12-13 08:19:37 plan: running
+2026-12-13 08:19:37 headless: claude -p for plan
+2026-12-13 08:19:39 headless plan: exit 1 in 2s session 13f5e391-ea27-41a6-a477-f1c0b196d4e3 -> 20261213-081939_plan.json
+2026-12-13 08:19:39 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-15 07:13:19 plan: running
+2026-12-15 07:13:19 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-15 07:16:40 plan: running
+2026-12-15 07:16:40 plan: ok
+2026-12-15 07:16:44 headless plan: exit 0 in 205s session 01a27742-d836-7482-867c-82f1d4b444b4 -> 20261215-071644_plan.jsonl
+2026-12-15 07:16:44 build: running
+2026-12-15 07:16:44 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 07:34:29 build: running
+2026-12-15 07:34:29 build: ok
+2026-12-15 07:34:35 headless build: exit 0 in 1071s session 01a27745-fa7e-7e52-8afc-be4e7c05861f -> 20261215-073435_build.jsonl
+2026-12-15 07:34:35 gates: running
+2026-12-15 07:36:22 gates: 0 hard, 0 warnings, 151 probe stills -> gates_report.md
+2026-12-15 07:36:22 gates: ok
+2026-12-15 07:36:22 stills: running
+2026-12-15 07:36:38 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 07:40:03 build: running
+2026-12-15 07:40:03 build: ok
+2026-12-15 07:40:03 gates: running
+2026-12-15 07:40:03 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/32699.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/32699.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 07:42:52 headless stills: exit 0 in 373s session 01a27758-33c5-72d1-b0a0-4a38538ca9bc -> 20261215-074252_stills.jsonl
+2026-12-15 07:42:52 stills: running
+2026-12-15 07:43:08 stills: waiting for the agent

@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 09:48:27",
+  "inputs": {
+    "words.json": "32cdeb99a43ae88029041a8e5b753773",
+    "script.txt": "8a9bcaecc80568112146c181dafc32c6",
+    "plan.md": "c19a302a2c5d7764af3b2498fa2fc30a"
+  },
+  "outputs": {
+    "beats": 20,
+    "story": "09_man_struck_by"
+  },
+  "note": ""
+}

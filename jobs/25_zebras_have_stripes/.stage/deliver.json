@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-15 15:28:03",
+  "inputs": {
+    "mp4": "13b2396bb89162c6c19e97f84e6f95b5",
+    "seo.json": "6de12dbc8f3d55d94358be9213217eb8",
+    "qa.json": "f7c468d781e171667b20d386619ffc4f",
+    "timeline": "890b9bc7c2c7d70164ab9ef5baafe479",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/25_zebras_have_stripes/25_zebras_have_stripes.mp4",
+    "mp4": "13b2396bb89162c6c19e97f84e6f95b5"
+  },
+  "note": ""
+}

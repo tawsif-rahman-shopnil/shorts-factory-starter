@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-15 15:17:53",
+  "inputs": {
+    "mp4": "de385b1bef71c8e7757fb0f961575765",
+    "seo.json": "5348105df71134e5cb10215566144c0a",
+    "qa.json": "b660c16364b730a604a707c49020c404",
+    "timeline": "a90871a90e1cca34f3f063ee03d181ea",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/24_mars_red_scientists/24_mars_red_scientists.mp4",
+    "mp4": "de385b1bef71c8e7757fb0f961575765"
+  },
+  "note": ""
+}

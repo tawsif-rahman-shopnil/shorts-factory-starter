@@ -1,0 +1,36 @@
+{
+ "mp4": "de385b1bef71c8e7757fb0f961575765",
+ "hard": [],
+ "warn": [
+  [
+   "SHIMMER",
+   920,
+   "20 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1140,
+   "8 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ]
+ ],
+ "info": {
+  "audio": {
+   "packets_identical": 2605,
+   "voice_packets": 2605,
+   "pcm_md5_mp4": "64e614d1c908e787f953d507b794d562",
+   "video_s": 68.0,
+   "voice_s": 68.0,
+   "end_diff_frames": 0.0,
+   "frames": 2040
+  },
+  "sync_ms": {
+   "max_abs": 16.7,
+   "mean": -2.6
+  },
+  "loudness": {
+   "lufs": -17.6,
+   "peak_dbfs": -0.4
+  }
+ },
+ "sheet": "9e22b4100212f147f14b5b929abfe58c"
+}

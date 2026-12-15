@@ -1,0 +1,117 @@
+import React from 'react';
+import * as THREE from 'three';
+import {lookToon} from '../../engine/look/look';
+import type {V3} from '../../engine/core/clock';
+
+export const ink = '#242034', cream = '#f8edd3', deep = '#214358', teal = '#2e8182';
+export const stripe = '#e45829', amber = '#ffb338', silver = '#b4cfcd';
+export const flat: V3 = [-Math.PI / 2, 0, 0];
+export const across: V3 = [Math.PI / 2, 0, 0];
+export const axial: V3 = [0, 0, -Math.PI / 2];
+const cube = new THREE.BoxGeometry(1, 1, 1);
+const sheet = new THREE.PlaneGeometry(1, 1);
+export const cylinder = new THREE.CylinderGeometry(1, 1, 1, 48);
+export const disc = new THREE.CircleGeometry(1, 80);
+const colours = new Map<string, THREE.Material>();
+function material(c: string, lit: boolean) {
+  const key = c + '/' + lit;
+  if (!colours.has(key)) colours.set(key, lit ? lookToon({color: c})
+    : new THREE.MeshBasicMaterial({color: c, toneMapped: false, fog: false}));
+  return colours.get(key)!;
+}
+type Part = {
+  name?: string; p?: V3; rot?: V3; s?: V3; c: string; geo?: THREE.BufferGeometry;
+  lit?: boolean; cast?: boolean;
+};
+export function Solid({name, p, rot, s, c, geo = cube, lit = true, cast = lit}: Part) {
+  return <mesh name={name} geometry={geo} material={material(c, lit)} position={p} rotation={rot}
+    scale={s} castShadow={cast} receiveShadow={lit} dispose={null}/>;
+}
+export function polygon(points: number[][], thickness: number, bevel = 0) {
+  const shape = new THREE.Shape(points.map(([x, y]) => new THREE.Vector2(x, y)));
+  shape.closePath();
+  return new THREE.ExtrudeGeometry(shape, {depth: thickness, bevelEnabled: bevel > 0,
+    bevelSize: bevel, bevelThickness: bevel, bevelSegments: 2}).translate(0, 0, -thickness / 2);
+}
+
+// All painted surfaces use the same coordinates as the adjacent geometry.
+// Dynamic drawings reuse just one canvas per mounted surface and always redraw
+// from the supplied state, so a seek works exactly like sequential playback.
+export type Pen = CanvasRenderingContext2D;
+export type Draw = (g: Pen, w: number, h: number) => void;
+function canvas(w: number, h: number) {
+  const el = document.createElement('canvas');
+  el.width = w;
+  el.height = h;
+  const t = new THREE.CanvasTexture(el);
+  t.anisotropy = 8;
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+function drawOn(map: THREE.CanvasTexture, draw: Draw) {
+  const el = map.image as HTMLCanvasElement;
+  const g = el.getContext('2d')!;
+  g.clearRect(0, 0, el.width, el.height);
+  g.save();
+  g.lineCap = g.lineJoin = 'round';
+  draw(g, el.width, el.height);
+  g.restore();
+  map.needsUpdate = true;
+}
+const textures = new Map<string, THREE.CanvasTexture>();
+export function painted(key: string, w: number, h: number, draw: Draw) {
+  if (!textures.has(key)) {
+    const t = canvas(w, h);
+    drawOn(t, draw);
+    textures.set(key, t);
+  }
+  return textures.get(key)!;
+}
+export function useDrawing(w: number, h: number, draw: Draw) {
+  const map = React.useMemo(() => canvas(w, h), [w, h]);
+  drawOn(map, draw);
+  React.useEffect(() => () => map.dispose(), [map]);
+  return map;
+}
+type Surface = {
+  map: THREE.Texture; name: string; p?: V3; rot?: V3; w?: number; h?: number;
+  geo?: THREE.BufferGeometry; lit?: boolean; opacity?: number;
+};
+export function Art({map, name, p, rot, w = 1, h = 1, geo = sheet, lit = false, opacity}: Surface) {
+  const m = React.useMemo(() => {
+    const alpha = opacity !== undefined;
+    const params = {map, alphaTest: alpha ? 0 : 0.45, transparent: alpha, depthWrite: !alpha, opacity: opacity ?? 1};
+    return lit ? lookToon(params) : new THREE.MeshBasicMaterial({...params, toneMapped: false, fog: false});
+  }, [map, lit, opacity]);
+  React.useEffect(() => () => m.dispose(), [m]);
+  return <mesh name={name} geometry={geo} material={m} position={p} rotation={rot} scale={[w, h, 1]}
+    castShadow={lit} receiveShadow={lit} dispose={null}/>;
+}
+export function grad(g: Pen, h: number, ...colours: string[]) {
+  const ramp = g.createLinearGradient(0, 0, 0, h);
+  colours.forEach((c, i) => ramp.addColorStop(i / (colours.length - 1), c));
+  return ramp;
+}
+export function line(g: Pen, points: number[][], colour: string, width: number) {
+  g.beginPath();
+  points.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y));
+  g.lineWidth = width;
+  g.strokeStyle = colour;
+  g.stroke();
+}
+export function fill(g: Pen, points: number[][], colour: string, edge = 0) {
+  g.beginPath();
+  points.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y));
+  g.closePath();
+  g.fillStyle = colour;
+  g.fill();
+  if (edge) { g.lineWidth = edge; g.strokeStyle = ink; g.stroke(); }
+}
+export function circle(g: Pen, x: number, y: number, r: number, c: string) {
+  g.fillStyle = c;
+  g.beginPath(); g.arc(x, y, r, 0, Math.PI * 2); g.fill();
+}
+export function rounded(g: Pen, x: number, y: number, w: number, h: number, r: number, c: string) {
+  g.fillStyle = c;
+  g.beginPath(); g.roundRect(x, y, w, h, r); g.fill();
+}

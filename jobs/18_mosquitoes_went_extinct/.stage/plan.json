@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 19:38:56",
+  "inputs": {
+    "words.json": "8db67445604648369cfeb81a9a1f3bd3",
+    "script.txt": "861fecc33826a5b80bfe1edd2b3f666d",
+    "plan.md": "06576ff479d841f46174d047b4d2f78d"
+  },
+  "outputs": {
+    "beats": 16,
+    "story": "18_mosquitoes_went_extinct"
+  },
+  "note": ""
+}

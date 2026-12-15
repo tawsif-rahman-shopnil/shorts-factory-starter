@@ -1,0 +1,352 @@
+{
+ "mp4": "43b1629f5994764f117f385a4559110f",
+ "hard": [
+  [
+   "FLICKER",
+   1876,
+   "luma 162 -> 176 -> 159 for one frame"
+  ],
+  [
+   "FLICKER",
+   1879,
+   "luma 159 -> 176 -> 165 for one frame"
+  ]
+ ],
+ "warn": [
+  [
+   "SHIMMER",
+   1090,
+   "226 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1091,
+   "415 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1092,
+   "333 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1093,
+   "120 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1094,
+   "147 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1243,
+   "32 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1244,
+   "41 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1245,
+   "20 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1246,
+   "6 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2063,
+   "35 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2064,
+   "46 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2065,
+   "26 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2066,
+   "90 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2067,
+   "48 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2068,
+   "21 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2069,
+   "22 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2070,
+   "41 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2071,
+   "82 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2072,
+   "35 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2073,
+   "48 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2074,
+   "20 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2075,
+   "10 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2076,
+   "39 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2077,
+   "39 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2078,
+   "37 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2079,
+   "35 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2080,
+   "16 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2081,
+   "36 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2082,
+   "25 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2083,
+   "71 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2084,
+   "55 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2085,
+   "7 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2086,
+   "51 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2087,
+   "39 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2088,
+   "56 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2089,
+   "53 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2090,
+   "25 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2091,
+   "46 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2093,
+   "9 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2094,
+   "105 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2095,
+   "31 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2096,
+   "68 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2097,
+   "16 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2099,
+   "74 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2100,
+   "67 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2101,
+   "73 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2102,
+   "18 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2103,
+   "10 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2104,
+   "82 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2105,
+   "49 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2106,
+   "44 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2107,
+   "51 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2108,
+   "46 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2109,
+   "52 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2110,
+   "17 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2111,
+   "33 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2112,
+   "48 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2113,
+   "80 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2114,
+   "58 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2116,
+   "11 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2117,
+   "93 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2118,
+   "55 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   2119,
+   "70 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ]
+ ],
+ "info": {
+  "audio": {
+   "packets_identical": 2785,
+   "voice_packets": 2785,
+   "pcm_md5_mp4": "fc9f600c6ce27c9a95b9b24acd6cb6ee",
+   "video_s": 72.7333,
+   "voice_s": 72.72,
+   "end_diff_frames": 0.4,
+   "frames": 2182
+  },
+  "sync_ms": {
+   "max_abs": 13.7,
+   "mean": -0.6
+  },
+  "loudness": {
+   "lufs": -17.4,
+   "peak_dbfs": -0.4
+  }
+ },
+ "sheet": "ea6e4a64def38cbb35e0296549f13854"
+}

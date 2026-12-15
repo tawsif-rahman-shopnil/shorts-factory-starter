@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 01:05:21",
+  "inputs": {
+    "words.json": "cef2604b12b90980fed91a1bd14c359e",
+    "script.txt": "b5e0a923cb9595a7bfe36174ab05e89e",
+    "plan.md": "05ddce64e284a4c9c27ab353e4117159"
+  },
+  "outputs": {
+    "beats": 17,
+    "story": "05_miss_unsinkable_woman"
+  },
+  "note": ""
+}

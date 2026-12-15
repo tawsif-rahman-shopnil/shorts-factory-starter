@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 17:40:55",
+  "inputs": {
+    "words.json": "dca9fc715fdb8eb74bee05851195d1a6",
+    "script.txt": "686fa9cb9445851475372aa1c38cc189",
+    "plan.md": "e23c99a32f57821f45b8702a4d418b8b"
+  },
+  "outputs": {
+    "beats": 18,
+    "story": "15_moon_disappeared_tonight"
+  },
+  "note": ""
+}

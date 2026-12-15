@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-15 05:17:12",
+  "inputs": {
+    "words.json": "a449a204d171cb974d0b3545c9c7c097",
+    "script.txt": "6594b4688bfda7dd93356305de0e85d1",
+    "plan.md": "8aec731d727f09accbce43dc154c1329"
+  },
+  "outputs": {
+    "beats": 18,
+    "story": "35_noise_cancelling_headphones"
+  },
+  "note": ""
+}

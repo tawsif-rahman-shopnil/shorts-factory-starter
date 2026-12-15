@@ -1,0 +1,14 @@
+{
+  "stage": "mux",
+  "ok": true,
+  "at": "2026-12-15 20:30:54",
+  "inputs": {
+    "voice": "05973e890502c7ae7d2f73bc614cd972",
+    "frames": "23ecfed479c2bc70733f6509c6f2405d"
+  },
+  "outputs": {
+    "mp4": "e37208d3eb2bf7cb76dc57c9d41a88e1",
+    "frames": 2177
+  },
+  "note": ""
+}

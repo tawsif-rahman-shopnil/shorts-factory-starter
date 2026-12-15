@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-13 02:55:43",
+  "inputs": {
+    "words.json": "215ef2cc89cb33f56ba94420b3ed79e4",
+    "script.txt": "3fba39c3409922159f8629ddde298c93",
+    "plan.md": "9b641a96275259b6a58bcbd22c95fdcf"
+  },
+  "outputs": {
+    "beats": 21,
+    "story": "03_yamaguchi"
+  },
+  "note": ""
+}

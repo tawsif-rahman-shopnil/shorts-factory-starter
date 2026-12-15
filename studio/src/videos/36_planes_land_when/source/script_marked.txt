@@ -1,0 +1,14 @@
+[fog] ঘন কুয়াশা। Pilot runway দেখতে পাচ্ছেন না। [wheels] তবুও plane নিরাপদে নেমে যায়। কীভাবে?
+উত্তরের নাম [ils] ILS, মানে Instrument Landing System।
+[beams] Runway-র কাছ থেকে দুটো অদৃশ্য radio beam আকাশে পাঠানো হয়।
+[centre] একটা বলে দেয়: plane runway-র ঠিক মাঝ বরাবর আছে কি না। বাঁয়ে না ডানে।
+[slope] আরেকটা বলে দেয়: plane ঠিক ঢালে নামছে কি না। বেশি উঁচুতে না বেশি নিচে।
+[dial] Cockpit-এর instrument এই দুটো signal দেখায়, যেন আকাশে একটা অদৃশ্য সিঁড়ি।
+[autoland] এবার আরও এক ধাপ।
+অনেক আধুনিক plane আর airport-এ আছে autoland।
+[rollout] Plane নিজেই সেই beam ধরে নামে, চাকা মাটি ছোঁয়, এমনকি runway-তে সোজা থাকে।
+[watch] Pilot পুরো সময় নজর রাখেন, দরকার হলে তখনই নিয়ন্ত্রণ নেবেন।
+[delhi] Delhi-র মতো শহরে, শীতের কুয়াশায়, এই system-ই flight চালু রাখে।
+[three] তবে এর জন্য plane, airport আর pilot, [certification] তিনজনেরই বিশেষ certification লাগে।
+তাই পরের বার [ladder] কুয়াশায় নিরাপদে নামবেন,
+জানবেন, আপনাকে পথ দেখিয়েছে অদৃশ্য radio-র একটা সিঁড়ি।

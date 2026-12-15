@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-15 00:56:01",
+  "inputs": {
+    "words.json": "7195a1cd653091ba83ebedfdcbf411ca",
+    "script.txt": "7f7ca0f2cf521fe79cfe69b98a4e8da6",
+    "plan.md": "341980cbb05ea8ce0bd7f5de5638e5a2"
+  },
+  "outputs": {
+    "beats": 13,
+    "story": "27_onions_make_cry"
+  },
+  "note": ""
+}

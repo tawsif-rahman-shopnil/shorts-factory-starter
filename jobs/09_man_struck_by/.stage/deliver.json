@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-14 10:20:36",
+  "inputs": {
+    "mp4": "9d4648781ff31122f7b86f21afc0292b",
+    "seo.json": "0f4ee5983f7dfc22ea844d465806eb70",
+    "qa.json": "118244ed07d2510e9ea18e047c9093ae",
+    "timeline": "10ccbd0bcd2d8e879606d5013f4670f2",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "52bd4f4428ef595cefdaf24fc734c69d"
+  },
+  "outputs": {
+    "path": "deliver/09_man_struck_by/09_man_struck_by.mp4",
+    "mp4": "9d4648781ff31122f7b86f21afc0292b"
+  },
+  "note": ""
+}

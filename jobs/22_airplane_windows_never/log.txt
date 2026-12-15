@@ -1,0 +1,51 @@
+2026-12-13 07:15:45 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 751 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:16:04 voice: wrote inbox/22.mp3 (1059569 bytes, md5 65c6f2ffc4ea8e884453031bf7e30dcd) in 20s, timestamps yes
+2026-12-13 08:19:08 ingest: running
+2026-12-13 08:19:08 ingest: voice.mp3 mp3 44100 Hz 1 ch 66.160 s md5 65c6f2ffc4ea8e884453031bf7e30dcd
+2026-12-13 08:19:08 ingest: ok
+2026-12-13 08:19:08 align: running
+2026-12-13 08:19:08 align (elevenlabs_tts): 124 words, 58 captions, 1 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:08 align: ok
+2026-12-13 08:19:08 plan: running
+2026-12-13 08:19:08 headless: claude -p for plan
+2026-12-13 08:19:10 headless plan: exit 1 in 2s session 20d26115-924f-4586-8b33-fdee5a5898c4 -> 20261213-081910_plan.json
+2026-12-13 08:19:10 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 21:52:10 plan: running
+2026-12-14 21:52:10 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 21:55:38 plan: running
+2026-12-14 21:55:38 plan: ok
+2026-12-14 21:55:42 headless plan: exit 0 in 212s session 01a27541-1ace-7242-a7e4-50e683825def -> 20261214-215542_plan.jsonl
+2026-12-14 21:55:42 build: running
+2026-12-14 21:55:42 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 22:15:33 build: running
+2026-12-14 22:15:33 build: ok
+2026-12-14 22:15:38 headless build: exit 0 in 1195s session 01a27544-56ed-7d20-908e-2b9a808c905b -> 20261214-221538_build.jsonl
+2026-12-14 22:15:38 gates: running
+2026-12-14 22:16:45 gates: 0 hard, 1 warnings, 118 probe stills -> gates_report.md
+2026-12-14 22:16:45 gates: ok
+2026-12-14 22:16:45 stills: running
+2026-12-14 22:17:02 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 22:18:56 stills: running
+2026-12-14 22:18:56 stills: ok
+2026-12-14 22:19:00 headless stills: exit 0 in 117s session 01a27557-df5d-7a12-b55c-c344fd1e2a30 -> 20261214-221900_stills.jsonl
+2026-12-14 22:19:00 render: running
+2026-12-14 22:19:01 render: 1985 frames, 0 kept, 1985 to render (first render)
+2026-12-14 22:20:01 render: 1985 frames in 1.0 min (1981 frames/min, 10 workers)
+2026-12-14 22:20:01 render: ok
+2026-12-14 22:20:01 mux: running
+2026-12-14 22:20:27 mux: AUDIO  PASS  1 audio stream (mp3), 2534/2534 packets identical to the voice, decoded PCM identical (md5 f150be97c102f1658840b97f1d5d646e)
+2026-12-14 22:20:27 mux: LENGTH PASS  video 66.1667 s (1985 frames) vs voice 66.16 s: 0.2 frames
+2026-12-14 22:20:27 mux: ok
+2026-12-14 22:20:27 qa: running
+2026-12-14 22:20:33 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-14 22:22:25 qa: running
+2026-12-14 22:22:26 qa: ok
+2026-12-14 22:22:29 headless qa: exit 0 in 116s session 01a2755b-165e-75b0-b6f5-47fa94efca66 -> 20261214-222229_qa.jsonl
+2026-12-14 22:22:29 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-14 22:23:32 seo: running
+2026-12-14 22:23:32 seo: title "বিমানের জানালা গোল কেন?" (23 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-14 22:23:32 seo: ok
+2026-12-14 22:23:36 headless seo: exit 0 in 67s session 01a2755c-da89-7760-8d78-346a4a6a0c57 -> 20261214-222336_seo.jsonl
+2026-12-14 22:23:36 deliver: running
+2026-12-14 22:23:38 deliver: deliver/22_airplane_windows_never
+2026-12-14 22:23:38 deliver: ok

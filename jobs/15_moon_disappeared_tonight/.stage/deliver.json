@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-15 20:43:27",
+  "inputs": {
+    "mp4": "2070f216dbd31ddd9296b52b419cdf2e",
+    "seo.json": "e441c427028b9ccb312ae0a8c0766060",
+    "qa.json": "fd382d49fc17fe665322ad91b630f005",
+    "timeline": "4eec35ca8221b34b2743320c79c64c6a",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/15_moon_disappeared_tonight/15_moon_disappeared_tonight.mp4",
+    "mp4": "2070f216dbd31ddd9296b52b419cdf2e"
+  },
+  "note": ""
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "ingest",
+  "ok": true,
+  "at": "2026-12-13 08:19:40",
+  "inputs": {
+    "inbox/40.mp3": "dfe8752a1adaff553c5214cd52def00d"
+  },
+  "outputs": {
+    "voice": "dfe8752a1adaff553c5214cd52def00d",
+    "duration": 70.48
+  },
+  "note": ""
+}

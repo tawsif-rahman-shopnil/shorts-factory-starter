@@ -1,0 +1,11 @@
+{
+  "stage": "stills",
+  "ok": false,
+  "at": "2026-12-15 07:13:19",
+  "inputs": {
+    "story": "b4679ffb30dc53472ecbea2206dbbec408533301d1a79d533da00f521bbf89fe",
+    "set": "c39903739ad9769666cddd3f90de59cc"
+  },
+  "outputs": {},
+  "note": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/37_upi_sends_money/gates/probe_frames.json'\nTraceback (most recent call last):\n  File \"/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py\", line 78, in run_job\n    out = m.run_stage(job)\n  File \"/Users/74w51f/Downloads/shorts-factory-starter/factory/gates.py\", line 194, in run_stage\n    raise StageFail(f'{len(allh)} hard gate failures ({\", \".join(kinds)}) - see jobs/{job.id}/gates_report.md; back to build')\nfactory.common.StageFail: 6 hard gate failures (COPLANAR) - see jobs/37_upi_sends_money/gates_report.md; back to build\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py\", line 78, in run_job\n    out = m.run_stage(job)\n  File \"/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py\", line 30, in run_stage\n    fr = frames(job)\n  File \"/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py\", line 11, in frames\n    pf = json.loads((job.work / 'gates' / 'probe_frames.json').read_text())\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1256, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1242, in open\n    return io.open(self, mode, buffering, encoding, errors, newline,\n  File \"/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py\", line 1110, in _opener\n    return self._accessor.open(self, flags, mode)\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/37_upi_sends_money/gates/probe_frames.json'\n"
+}

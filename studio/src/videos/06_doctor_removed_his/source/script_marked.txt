@@ -1,0 +1,14 @@
+[hook] হাজার হাজার কিলোমিটারের মধ্যে তিনিই একমাত্র doctor… [patient] আর patient তিনি নিজেই।
+[place] 1961, Antarctica। [station] এক Soviet research station-এ [doctor] 27 বছরের surgeon, Leonid Rogozov।
+[pain] একদিন পেটে তীব্র ব্যথা। জ্বর। [diag] তিনি বুঝে গেলেন: appendicitis।
+[risk] Appendix ফেটে গেলে মৃত্যু প্রায় নিশ্চিত।
+[storm] বাইরে বরফের ঝড়। কোনো plane আসতে পারবে না। [alone] Station-এ আর কোনো doctor নেই।
+[decision] তখন Rogozov এমন একটা সিদ্ধান্ত নিলেন, যা শুনলে আজও গায়ে কাঁটা দেয়।
+[self] তিনি নিজের operation নিজেই করবেন।
+[team] Team-এর একজন instrument এগিয়ে দিলেন, আরেকজন ধরলেন mirror। [incision] Rogozov নিজের পেটে local anaesthesia দিলেন… আর cut করলেন।
+[mirror] কখনো mirror দেখে, কখনো হাত দিয়ে অনুভব করে।
+[weak] কয়েক মিনিট পরপর দুর্বল লাগত, থামতেন… আবার শুরু করতেন।
+[out] প্রায় দু'ঘণ্টা পর appendix বাইরে।
+[back] দু'সপ্তাহের মধ্যে [work] তিনি আবার কাজে ফিরলেন।
+[imagine] ভাবুন… ভয়ের সামনে তিনি একা, [hand] আর কাঁপছিল তাঁরই হাত।
+তবুও তিনি blade ছাড়েননি।

@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-15 01:33:59",
+  "inputs": {
+    "words.json": "da219483440773d11d03011d5c122a4e",
+    "script.txt": "f1499f8611ab496b4ea5b85854f2c0a6",
+    "plan.md": "275b5cff426b0691ce3be89993a9c127"
+  },
+  "outputs": {
+    "beats": 16,
+    "story": "28_time_feels_faster"
+  },
+  "note": ""
+}

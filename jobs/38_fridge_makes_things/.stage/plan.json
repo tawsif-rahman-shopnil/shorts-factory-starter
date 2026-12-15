@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-15 07:16:40",
+  "inputs": {
+    "words.json": "ba4de1e04ef67b459ee9c6f6df9013e5",
+    "script.txt": "c44df2b8d49648b03edded76329d9d28",
+    "plan.md": "ff452b286318bb16bbdcfc1ebd94a5be"
+  },
+  "outputs": {
+    "beats": 13,
+    "story": "38_fridge_makes_things"
+  },
+  "note": ""
+}

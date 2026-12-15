@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-14 17:37:33",
+  "inputs": {
+    "mp4": "8d530bee84449c2a4f3658cb1d268729",
+    "seo.json": "e6b8b21b30b710ed86aa8b3874b7b4ce",
+    "qa.json": "514976eff3b4ae6d2774634694116a8a",
+    "timeline": "b0b9c8581613f0334280401bc701cd92",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/14_india_got_no/14_india_got_no.mp4",
+    "mp4": "8d530bee84449c2a4f3658cb1d268729"
+  },
+  "note": ""
+}

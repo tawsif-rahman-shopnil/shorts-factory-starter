@@ -1,0 +1,11 @@
+{
+  "stage": "qa",
+  "ok": false,
+  "at": "2026-12-15 20:25:16",
+  "inputs": {
+    "mp4": "43b1629f5994764f117f385a4559110f",
+    "qa.py": "173ae76268b1d8356ae45ff00b3376c5"
+  },
+  "outputs": {},
+  "note": "2 QA failures (FLICKER) - see jobs/06_doctor_removed_his/out/qa_report.md"
+}

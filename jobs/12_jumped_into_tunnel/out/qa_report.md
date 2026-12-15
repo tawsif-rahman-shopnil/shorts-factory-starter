@@ -1,0 +1,88 @@
+# QA - 12_jumped_into_tunnel
+
+**PASS**: 0 hard, 76 warnings
+
+- AUDIO: 2583/2583 packets identical, decoded PCM md5 eeb6d72cb669febd4725a57a4c3fde0e (same as the voice)
+- LENGTH: 2024 frames, video 67.4667 s vs voice 67.44 s (+0.8 frames)
+- SYNC: max 13.7 ms, mean -0.1 ms (limit 20)
+- LOUD: -17.8 LUFS, peak -0.3 dBFS
+
+
+## Warnings
+
+- SHIMMER f652: 11 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f653: 13 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f654: 10 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f679: 13 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f708: 21 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f709: 15 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f711: 12 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f712: 14 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f713: 10 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f714: 14 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f715: 16 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f716: 18 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f717: 22 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f946: 165 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f947: 171 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f948: 186 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f949: 170 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f950: 167 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f951: 177 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f952: 178 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f953: 187 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f954: 202 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f955: 208 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f956: 211 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f957: 203 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f982: 142 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f983: 132 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f984: 131 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f985: 122 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f986: 120 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f987: 127 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f988: 113 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f989: 154 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f990: 142 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f991: 125 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1072: 224 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1074: 236 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1075: 240 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1076: 243 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1077: 226 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1078: 213 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1079: 219 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1080: 224 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1081: 219 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1082: 214 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1083: 215 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1084: 223 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1085: 216 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1086: 181 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1087: 178 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1088: 208 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1089: 224 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1090: 220 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1091: 214 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1092: 206 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1093: 188 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1094: 187 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1095: 202 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1165: 60 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1166: 66 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1167: 66 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1168: 66 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1169: 74 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1170: 74 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1171: 74 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1172: 65 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1173: 66 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1174: 67 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1175: 68 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1176: 62 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1177: 64 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1178: 59 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1240: 7 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1696: 34 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1697: 59 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not
+- SHIMMER f1698: 62 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not

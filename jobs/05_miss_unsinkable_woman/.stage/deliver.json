@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-15 13:45:21",
+  "inputs": {
+    "mp4": "c6cf0e7099fa58601231bca8bcf960ee",
+    "seo.json": "cee03cdb4368e43c2ad0fbe791852905",
+    "qa.json": "aceb298c66c35d60a8decc5407984d2d",
+    "timeline": "2f09f0abf22c73ff1c464f4a42eb6937",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/05_miss_unsinkable_woman/05_miss_unsinkable_woman.mp4",
+    "mp4": "c6cf0e7099fa58601231bca8bcf960ee"
+  },
+  "note": ""
+}

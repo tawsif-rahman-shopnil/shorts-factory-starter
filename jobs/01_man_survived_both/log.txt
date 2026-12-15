@@ -1,0 +1,104 @@
+2026-12-13 01:46:00 ingest: running
+2026-12-13 01:46:00 ingest: voice.mp3 mp3 44100 Hz 1 ch 69.407 s md5 6cf63a1fc00a34b214a0b2edeef120a0
+2026-12-13 01:46:00 ingest: ok
+2026-12-13 01:46:00 align: running
+2026-12-13 01:46:06 align (pauses): 138 words, 58 captions, 5 CAPWIDE warnings, 0 notes
+2026-12-13 01:46:06 align: ok
+2026-12-13 02:55:43 plan: running
+2026-12-13 02:55:43 plan: ok
+2026-12-13 02:55:43 build: running
+2026-12-13 02:55:43 build: ok
+2026-12-13 02:55:43 gates: running
+2026-12-13 02:57:25 gates: 0 hard, 69 warnings, 113 probe stills -> gates_report.md
+2026-12-13 02:57:25 gates: ok
+2026-12-13 02:57:25 stills: running
+2026-12-13 02:57:52 stills: waiting for the agent
+2026-12-13 02:58:26 build: running
+2026-12-13 02:58:26 build: ok
+2026-12-13 02:58:26 gates: running
+2026-12-13 03:00:06 gates: 0 hard, 69 warnings, 113 probe stills -> gates_report.md
+2026-12-13 03:00:06 gates: ok
+2026-12-13 03:00:06 stills: running
+2026-12-13 03:00:33 stills: waiting for the agent
+2026-12-13 03:00:47 stills: running
+2026-12-13 03:00:47 stills: ok
+2026-12-13 03:00:47 render: running
+2026-12-13 03:00:53 render: 2083 frames, 0 kept, 2083 to render (first render)
+2026-12-13 03:02:14 render: 2083 frames in 1.3 min (1560 frames/min, 10 workers)
+2026-12-13 03:02:14 render: ok
+2026-12-13 03:02:14 mux: running
+2026-12-13 03:02:43 mux: AUDIO  PASS  1 audio stream (mp3), 2657/2657 packets identical to the voice, decoded PCM identical (md5 ff74b2f6f2bb3a8ecb3e204735e02e8c)
+2026-12-13 03:02:43 mux: LENGTH PASS  video 69.4333 s (2083 frames) vs voice 69.407313 s: 0.781 frames
+2026-12-13 03:02:43 mux: ok
+2026-12-13 03:02:43 qa: running
+2026-12-13 03:03:01 qa: running
+2026-12-13 03:03:12 qa: waiting for the agent
+2026-12-13 03:04:02 qa: running
+2026-12-13 03:04:02 qa: ok
+2026-12-13 06:33:39 align: running
+2026-12-13 06:33:45 align (pauses): 138 words, 58 captions, 5 CAPWIDE warnings, 0 notes
+2026-12-13 06:33:45 align: ok
+2026-12-13 06:33:45 seo: running
+2026-12-13 06:33:45 seo: title "দুটো atomic bomb থেকেই বেঁচে ফিরলেন এক মানুষ | Tsutomu Yamaguchi" (64 chars), 5 hashtags, 12 tags, 0 warnings
+2026-12-13 06:33:45 seo: ok
+2026-12-13 06:33:45 deliver: running
+2026-12-13 06:33:47 deliver: deliver/01_man_survived_both
+2026-12-13 06:33:47 deliver: ok
+2026-12-13 07:04:42 deliver: running
+2026-12-13 07:04:44 deliver: deliver/01_man_survived_both
+2026-12-13 07:04:44 deliver: ok
+2026-12-13 12:06:03 qa: running
+2026-12-13 12:06:03 FAIL qa: command failed (1): ffprobe -v error -show_entries stream=index,codec_type,codec_name,nb_frames,duration,width,height,pix_fmt,r_frame_rate,sample_rate,channels -show_entries format=duration -of json /Users/74w51f/Downloads/shorts-factory-starter/jobs/01_man_survived_both/out/01_man_survived_both.mp4
+{
+
+}
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x78a6c58000] moov atom not found
+/Users/74w51f/Downloads/shorts-factory-starter/jobs/01_man_survived_both/out/01_man_survived_both.mp4: Invalid data found when processing input
+
+2026-12-13 23:28:54 build: running
+2026-12-13 23:28:54 build: ok
+2026-12-13 23:28:54 gates: running
+2026-12-13 23:30:37 gates: 0 hard, 69 warnings, 113 probe stills -> gates_report.md
+2026-12-13 23:30:37 gates: ok
+2026-12-13 23:30:37 stills: running
+2026-12-13 23:31:04 headless: claude -p for stills
+2026-12-13 23:31:46 build: running
+2026-12-13 23:31:46 build: ok
+2026-12-13 23:31:46 gates: running
+2026-12-13 23:33:27 gates: 0 hard, 70 warnings, 113 probe stills -> gates_report.md
+2026-12-13 23:33:27 gates: ok
+2026-12-13 23:33:27 stills: running
+2026-12-13 23:33:54 stills: waiting for the agent
+2026-12-13 23:34:01 build: running
+2026-12-13 23:34:01 build: ok
+2026-12-13 23:34:01 gates: running
+2026-12-13 23:35:38 gates: 0 hard, 69 warnings, 110 probe stills -> gates_report.md
+2026-12-13 23:35:38 gates: ok
+2026-12-13 23:35:38 stills: running
+2026-12-13 23:36:05 stills: waiting for the agent
+2026-12-13 23:36:14 stills: running
+2026-12-13 23:36:14 stills: ok
+2026-12-13 23:36:21 headless stills: exit 0 in 317s session 3fe176a5-1473-4b1c-b7c8-212bd13c7324 -> 20261213-233621_stills.json
+2026-12-13 23:36:21 render: running
+2026-12-13 23:36:28 render: 2083 frames, 0 kept, 2083 to render (set files changed)
+2026-12-13 23:37:48 render: 2083 frames in 1.3 min (1557 frames/min, 10 workers)
+2026-12-13 23:37:48 render: ok
+2026-12-13 23:37:48 mux: running
+2026-12-13 23:38:18 mux: AUDIO  PASS  1 audio stream (mp3), 2657/2657 packets identical to the voice, decoded PCM identical (md5 ff74b2f6f2bb3a8ecb3e204735e02e8c)
+2026-12-13 23:38:18 mux: LENGTH PASS  video 69.4333 s (2083 frames) vs voice 69.407313 s: 0.781 frames
+2026-12-13 23:38:18 mux: ok
+2026-12-13 23:38:18 qa: running
+2026-12-13 23:38:29 headless: claude -p for qa
+2026-12-13 23:38:57 qa: running
+2026-12-13 23:38:57 qa: ok
+2026-12-13 23:39:00 headless qa: exit 0 in 31s session 4288320a-763e-405e-9b2b-6cd533e5735b -> 20261213-233900_qa.json
+2026-12-13 23:39:00 deliver: running
+2026-12-13 23:39:02 deliver: deliver/01_man_survived_both
+2026-12-13 23:39:03 deliver: ok
+2026-12-14 12:36:58 build: running
+2026-12-14 12:36:58 build: ok
+2026-12-14 12:36:58 gates: running
+2026-12-14 12:38:37 gates: 0 hard, 69 warnings, 110 probe stills -> gates_report.md
+2026-12-14 12:38:37 gates: ok
+2026-12-14 12:38:37 stills: running
+2026-12-14 12:39:03 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills

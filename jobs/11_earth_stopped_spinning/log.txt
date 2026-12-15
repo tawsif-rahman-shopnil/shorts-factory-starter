@@ -1,0 +1,55 @@
+2026-12-13 07:11:49 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 726 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:12:09 voice: wrote inbox/11.mp3 (988098 bytes, md5 f67ba620f280731306b94524e8f1506d) in 20s, timestamps yes
+2026-12-13 08:18:48 ingest: running
+2026-12-13 08:18:48 ingest: voice.mp3 mp3 44100 Hz 1 ch 61.680 s md5 f67ba620f280731306b94524e8f1506d
+2026-12-13 08:18:48 ingest: ok
+2026-12-13 08:18:48 align: running
+2026-12-13 08:18:48 align (elevenlabs_tts): 122 words, 52 captions, 3 CAPWIDE warnings, 0 notes
+2026-12-13 08:18:48 align: ok
+2026-12-13 08:18:48 plan: running
+2026-12-13 08:18:48 headless: claude -p for plan
+2026-12-13 08:18:49 headless plan: exit 1 in 2s session 1902f180-7e3e-4542-b137-978930203c56 -> 20261213-081849_plan.json
+2026-12-13 08:18:49 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 13:39:04 plan: running
+2026-12-14 13:39:04 headless: Google Antigravity (gemini-4-hydrogen-high) for plan
+2026-12-14 13:39:11 headless plan: exit 3 in 7s session c9475bb6-4b58-4827-b200-9100af92b8f8 -> 20261214-133911_plan.json
+2026-12-14 13:39:11 FAIL plan: Google Antigravity failed during plan (exit 3): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 167h16m8s.
+2026-12-14 15:28:31 plan: running
+2026-12-14 15:28:31 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 15:33:13 plan: running
+2026-12-14 15:33:13 plan: ok
+2026-12-14 15:33:17 headless plan: exit 0 in 287s session 01a273e1-daa1-7333-823d-8f39610d8aeb -> 20261214-153317_plan.jsonl
+2026-12-14 15:33:17 build: running
+2026-12-14 15:33:17 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 15:52:43 build: running
+2026-12-14 15:52:43 build: ok
+2026-12-14 15:52:50 headless build: exit 0 in 1172s session 01a273e6-3a23-7530-b3ee-e3d0c1c7ee54 -> 20261214-155250_build.jsonl
+2026-12-14 15:52:50 gates: running
+2026-12-14 15:53:35 gates: 0 hard, 3 warnings, 67 probe stills -> gates_report.md
+2026-12-14 15:53:35 gates: ok
+2026-12-14 15:53:35 stills: running
+2026-12-14 15:53:52 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 15:55:42 stills: running
+2026-12-14 15:55:42 stills: ok
+2026-12-14 15:55:46 headless stills: exit 0 in 114s session 01a273f9-11ab-71d3-8ff3-d8cac1f2103f -> 20261214-155546_stills.jsonl
+2026-12-14 15:55:46 render: running
+2026-12-14 15:55:47 render: 1851 frames, 0 kept, 1851 to render (first render)
+2026-12-14 15:56:47 render: 1851 frames in 1.0 min (1847 frames/min, 10 workers)
+2026-12-14 15:56:47 render: ok
+2026-12-14 15:56:47 mux: running
+2026-12-14 15:57:14 mux: AUDIO  PASS  1 audio stream (mp3), 2363/2363 packets identical to the voice, decoded PCM identical (md5 b86f107062dd8404922732cc6c924be3)
+2026-12-14 15:57:14 mux: LENGTH PASS  video 61.7 s (1851 frames) vs voice 61.68 s: 0.6 frames
+2026-12-14 15:57:14 mux: ok
+2026-12-14 15:57:14 qa: running
+2026-12-14 15:57:19 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-14 15:58:46 qa: running
+2026-12-14 15:58:46 qa: ok
+2026-12-14 15:58:50 headless qa: exit 0 in 91s session 01a273fc-3b06-74e2-beb9-dca75c70ff94 -> 20261214-155850_qa.jsonl
+2026-12-14 15:58:50 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-14 15:59:41 seo: running
+2026-12-14 15:59:41 seo: title "পৃথিবী এক সেকেন্ডের জন্য ঘোরা বন্ধ করলে কী হবে?" (47 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-14 15:59:41 seo: ok
+2026-12-14 15:59:45 headless seo: exit 0 in 55s session 01a273fd-9cfc-70c2-a99f-e4d392d602a3 -> 20261214-155945_seo.jsonl
+2026-12-14 15:59:45 deliver: running
+2026-12-14 15:59:47 deliver: deliver/11_earth_stopped_spinning
+2026-12-14 15:59:47 deliver: ok

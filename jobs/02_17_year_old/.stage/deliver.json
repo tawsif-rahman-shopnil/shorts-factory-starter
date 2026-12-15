@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-13 23:43:31",
+  "inputs": {
+    "mp4": "77e8cef3ffaa1d913375d637310cf341",
+    "seo.json": "f267884cfebc3c932b989ed1a4dee3fa",
+    "qa.json": "4c08a63c2e19e04d973ac8933ca89a7d",
+    "timeline": "54cc9b4e34389def2b6a7e1b1bb5cbcf",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "52bd4f4428ef595cefdaf24fc734c69d"
+  },
+  "outputs": {
+    "path": "deliver/02_17_year_old/02_17_year_old.mp4",
+    "mp4": "77e8cef3ffaa1d913375d637310cf341"
+  },
+  "note": ""
+}

@@ -1,0 +1,86 @@
+2026-12-13 07:12:09 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 770 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:12:28 voice: wrote inbox/12.mp3 (1080049 bytes, md5 a9261d6125da89941b381e19927faf7a) in 19s, timestamps yes
+2026-12-13 08:18:49 ingest: running
+2026-12-13 08:18:49 ingest: voice.mp3 mp3 44100 Hz 1 ch 67.440 s md5 a9261d6125da89941b381e19927faf7a
+2026-12-13 08:18:49 ingest: ok
+2026-12-13 08:18:49 align: running
+2026-12-13 08:18:49 align (elevenlabs_tts): 126 words, 56 captions, 3 CAPWIDE warnings, 0 notes
+2026-12-13 08:18:49 align: ok
+2026-12-13 08:18:49 plan: running
+2026-12-13 08:18:49 headless: claude -p for plan
+2026-12-13 08:18:51 headless plan: exit 1 in 2s session 774401ae-1e88-4954-89b8-49f0b6fa2822 -> 20261213-081851_plan.json
+2026-12-13 08:18:51 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 13:39:11 plan: running
+2026-12-14 13:39:11 headless: Google Antigravity (gemini-4-hydrogen-high) for plan
+2026-12-14 13:39:17 headless plan: exit 3 in 6s session 4910550c-c852-4922-8121-aedd39eb8074 -> 20261214-133917_plan.json
+2026-12-14 13:39:17 FAIL plan: Google Antigravity failed during plan (exit 3): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 167h16m1s.
+2026-12-14 15:59:47 plan: running
+2026-12-14 15:59:47 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 16:02:49 plan: running
+2026-12-14 16:02:49 plan: ok
+2026-12-14 16:02:54 headless plan: exit 0 in 186s session 01a273fe-7db1-7671-9964-1bf3d1f9b307 -> 20261214-160254_plan.jsonl
+2026-12-14 16:02:54 build: running
+2026-12-14 16:02:54 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 16:22:04 build: running
+2026-12-14 16:22:04 build: ok
+2026-12-14 16:22:10 headless build: exit 0 in 1157s session 01a27401-55ba-7d11-9a18-cfb6b7f4a603 -> 20261214-162210_build.jsonl
+2026-12-14 16:22:10 gates: running
+2026-12-14 16:23:03 gates: 5 hard, 3 warnings, 86 probe stills -> gates_report.md
+2026-12-14 16:23:03 FAIL gates: 5 hard gate failures (COPLANAR) - see jobs/12_jumped_into_tunnel/gates_report.md; back to build
+2026-12-14 16:23:03 gates failed: headless build fix 1
+2026-12-14 16:23:03 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 16:24:26 build: running
+2026-12-14 16:24:26 build: ok
+2026-12-14 16:24:26 gates: running
+2026-12-14 16:24:26 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/4074.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/4074.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 16:26:44 headless build: exit 0 in 221s session 01a27413-c942-7060-99a3-ee33d082f6a9 -> 20261214-162644_build.jsonl
+2026-12-14 16:26:44 gates: running
+2026-12-14 16:27:34 gates: 0 hard, 3 warnings, 86 probe stills -> gates_report.md
+2026-12-14 16:27:34 gates: ok
+2026-12-14 16:27:34 stills: running
+2026-12-14 16:27:52 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 16:31:47 stills: running
+2026-12-14 16:31:47 stills: ok
+2026-12-14 16:31:51 headless stills: exit 0 in 240s session 01a27418-3165-73a1-9d10-d74895613968 -> 20261214-163151_stills.jsonl
+2026-12-14 16:31:51 render: running
+2026-12-14 16:31:53 render: 2024 frames, 0 kept, 2024 to render (first render)
+2026-12-14 16:32:53 render: 2024 frames in 1.0 min (2010 frames/min, 10 workers)
+2026-12-14 16:32:53 render: ok
+2026-12-14 16:32:53 mux: running
+2026-12-14 16:33:20 mux: AUDIO  PASS  1 audio stream (mp3), 2583/2583 packets identical to the voice, decoded PCM identical (md5 eeb6d72cb669febd4725a57a4c3fde0e)
+2026-12-14 16:33:20 mux: LENGTH PASS  video 67.4667 s (2024 frames) vs voice 67.44 s: 0.8 frames
+2026-12-14 16:33:20 mux: ok
+2026-12-14 16:33:20 qa: running
+2026-12-14 16:33:25 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-14 16:35:36 qa: running
+2026-12-14 16:35:36 qa: ok
+2026-12-14 16:35:39 headless qa: exit 0 in 134s session 01a2741d-488c-72e1-9346-16fd6b3ee497 -> 20261214-163539_qa.jsonl
+2026-12-14 16:35:39 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-14 16:36:23 seo: running
+2026-12-14 16:36:23 seo: title "সুড়ঙ্গে লাফ দিলে প্রায় ৩৮ মিনিটে পৃথিবীর ওপারে?" (49 chars), 4 hashtags, 13 tags, 0 warnings
+2026-12-14 16:36:23 seo: ok
+2026-12-14 16:36:28 headless seo: exit 0 in 49s session 01a2741f-53b3-7922-a238-aece8bb2c00c -> 20261214-163628_seo.jsonl
+2026-12-14 16:36:28 deliver: running
+2026-12-14 16:36:30 deliver: deliver/12_jumped_into_tunnel
+2026-12-14 16:36:30 deliver: ok

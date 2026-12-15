@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-14 22:23:38",
+  "inputs": {
+    "mp4": "031c5c6366ac5d6b571c01d6b31684c4",
+    "seo.json": "38568513f27fb4bfb2390173c44c7a15",
+    "qa.json": "ed058b92145eeb35bdd56bd460ff866f",
+    "timeline": "47b12af283a806378bc5fc20d6b97d49",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/22_airplane_windows_never/22_airplane_windows_never.mp4",
+    "mp4": "031c5c6366ac5d6b571c01d6b31684c4"
+  },
+  "note": ""
+}

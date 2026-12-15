@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 06:34:26",
+  "inputs": {
+    "words.json": "711b4d2440473d3bd61187e4a136cda5",
+    "script.txt": "974317a734247d58bb29c2a0745eaa52",
+    "plan.md": "9fc75d41dcc33fd757cd820c9273f923"
+  },
+  "outputs": {
+    "beats": 17,
+    "story": "08_only_person_confirmed"
+  },
+  "note": ""
+}

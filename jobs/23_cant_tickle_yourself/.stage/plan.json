@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 22:25:55",
+  "inputs": {
+    "words.json": "d434e831b1d41809fc36114abb559dff",
+    "script.txt": "50c5fd453784d08b6d8c5a1ab584d30b",
+    "plan.md": "cbf81c65ffc72cb2cb523048be35916c"
+  },
+  "outputs": {
+    "beats": 14,
+    "story": "23_cant_tickle_yourself"
+  },
+  "note": ""
+}

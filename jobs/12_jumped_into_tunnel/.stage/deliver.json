@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-14 16:36:30",
+  "inputs": {
+    "mp4": "1aed6b4716343b5a7f1e4cd5a771d7e5",
+    "seo.json": "029c922cd091a5333e13fe49979d7916",
+    "qa.json": "e708cc1ea3766314ad1465510a239732",
+    "timeline": "6303454eff48d87c386320c878f50553",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/12_jumped_into_tunnel/12_jumped_into_tunnel.mp4",
+    "mp4": "1aed6b4716343b5a7f1e4cd5a771d7e5"
+  },
+  "note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "stage": "qa",
+  "ok": true,
+  "at": "2026-12-14 17:03:45",
+  "inputs": {
+    "mp4": "3869fdaea2aa06ec2becfa57c4390b8a",
+    "qa.py": "173ae76268b1d8356ae45ff00b3376c5"
+  },
+  "outputs": {
+    "hard": 0,
+    "warnings": 5
+  },
+  "note": ""
+}

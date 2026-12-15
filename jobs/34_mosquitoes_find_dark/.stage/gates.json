@@ -1,0 +1,18 @@
+{
+  "stage": "gates",
+  "ok": true,
+  "at": "2026-12-15 05:04:39",
+  "inputs": {
+    "story": "0599dbca936f8c90cacdee89b554f87e08533301d1a79d533da00f521bbf89fe",
+    "words.json": "c3733c1ebd1ce3bdcc0970be13a4718a",
+    "script.txt": "b94d5667902b45a691529f135b7b1e00",
+    "voice": "2d264f29c3ed2747c0fca07d3dca8f2c",
+    "gates.py": "81224dc91c3a836a9f4c13a710cd32ad"
+  },
+  "outputs": {
+    "hard": 0,
+    "warnings": 4,
+    "probe_frames": 158
+  },
+  "note": ""
+}

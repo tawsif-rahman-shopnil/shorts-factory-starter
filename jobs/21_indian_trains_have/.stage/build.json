@@ -1,0 +1,14 @@
+{
+  "stage": "build",
+  "ok": true,
+  "at": "2026-12-14 21:50:06",
+  "inputs": {
+    "story": "348b607d6c3a283e95008094b1c3be2508533301d1a79d533da00f521bbf89fe",
+    "plan.md": "c778055150ef29cb31fe214da5b5d128",
+    "words.json": "a8991012444eaff2b44c433ac5accb5a"
+  },
+  "outputs": {
+    "frames": 2297
+  },
+  "note": ""
+}

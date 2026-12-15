@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-15 08:13:04",
+  "inputs": {
+    "mp4": "afffea46a119e2a98615039c0746a1fd",
+    "seo.json": "129dd950b2eb931145d5f12c3e9f1266",
+    "qa.json": "97411f77bf1e79121e9af8794a769c19",
+    "timeline": "45d2036d4822357a32eed315d2f38a05",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/39_submarines_sink_rise/39_submarines_sink_rise.mp4",
+    "mp4": "afffea46a119e2a98615039c0746a1fd"
+  },
+  "note": ""
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "render",
+  "ok": true,
+  "at": "2026-12-15 08:09:54",
+  "inputs": {
+    "story": "49451234d3bba1ea0c321f5ecdabd3c308533301d1a79d533da00f521bbf89fe",
+    "set": "17d474280e8c0d90d98ffe3c23c18826",
+    "voice": "227d019da534c6776cf299ff1d928aab"
+  },
+  "outputs": {
+    "frames": 1844,
+    "rendered": 1844,
+    "bytes": 423447539,
+    "state": "69de1226f0cfde581811b707b6028a39"
+  },
+  "note": ""
+}

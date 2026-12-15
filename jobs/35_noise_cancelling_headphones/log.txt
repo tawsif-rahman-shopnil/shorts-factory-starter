@@ -1,0 +1,107 @@
+2026-12-13 07:20:18 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 746 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:20:41 voice: wrote inbox/35.mp3 (1163223 bytes, md5 225a567ca4710055391fbea722b001a3) in 24s, timestamps yes
+2026-12-13 08:19:31 ingest: running
+2026-12-13 08:19:31 ingest: voice.mp3 mp3 44100 Hz 1 ch 72.640 s md5 225a567ca4710055391fbea722b001a3
+2026-12-13 08:19:31 ingest: ok
+2026-12-13 08:19:31 align: running
+2026-12-13 08:19:31 align (elevenlabs_tts): 125 words, 55 captions, 1 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:31 align: ok
+2026-12-13 08:19:31 plan: running
+2026-12-13 08:19:31 headless: claude -p for plan
+2026-12-13 08:19:33 headless plan: exit 1 in 2s session 8b0fe377-dc7b-4974-9b6d-84e467d0936c -> 20261213-081933_plan.json
+2026-12-13 08:19:33 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-15 05:13:11 plan: running
+2026-12-15 05:13:11 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-15 05:17:12 plan: running
+2026-12-15 05:17:12 plan: ok
+2026-12-15 05:17:16 headless plan: exit 0 in 245s session 01a276d4-de21-7d62-b4d6-a2606492f6f3 -> 20261215-051716_plan.jsonl
+2026-12-15 05:17:16 build: running
+2026-12-15 05:17:16 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 05:39:55 build: running
+2026-12-15 05:39:55 build: ok
+2026-12-15 05:40:00 headless build: exit 0 in 1364s session 01a276d8-9ac6-7f40-a18c-11e9e56f74d5 -> 20261215-054000_build.jsonl
+2026-12-15 05:40:00 gates: running
+2026-12-15 05:41:51 gates: 82 hard, 1 warnings, 189 probe stills -> gates_report.md
+2026-12-15 05:41:51 FAIL gates: 82 hard gate failures (COPLANAR, OCCL) - see jobs/35_noise_cancelling_headphones/gates_report.md; back to build
+2026-12-15 05:41:51 gates failed: headless build fix 1
+2026-12-15 05:41:51 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 05:44:53 build: running
+2026-12-15 05:44:53 build: ok
+2026-12-15 05:44:53 gates: running
+2026-12-15 05:44:53 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/12254.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/12254.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 05:48:19 build: running
+2026-12-15 05:48:19 build: ok
+2026-12-15 05:48:19 gates: running
+2026-12-15 05:48:19 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/12464.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/12464.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 05:48:49 headless build: exit 0 in 418s session 01a276ef-1d8b-7aa3-b729-2f8fa6f68a41 -> 20261215-054849_build.jsonl
+2026-12-15 05:48:49 gates: running
+2026-12-15 05:50:37 gates: 0 hard, 1 warnings, 189 probe stills -> gates_report.md
+2026-12-15 05:50:37 gates: ok
+2026-12-15 05:50:37 stills: running
+2026-12-15 05:50:58 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 05:52:29 stills: running
+2026-12-15 05:52:29 stills: ok
+2026-12-15 05:52:37 headless stills: exit 0 in 99s session 01a276f7-7672-7bc3-9d12-79438b058f67 -> 20261215-055237_stills.jsonl
+2026-12-15 05:52:37 render: running
+2026-12-15 05:52:38 render: 2180 frames, 0 kept, 2180 to render (first render)
+2026-12-15 05:53:59 render: 2180 frames in 1.3 min (1626 frames/min, 10 workers)
+2026-12-15 05:53:59 render: ok
+2026-12-15 05:53:59 mux: running
+2026-12-15 05:54:25 mux: AUDIO  PASS  1 audio stream (mp3), 2782/2782 packets identical to the voice, decoded PCM identical (md5 d0333af7307d80e3ccfcb4aa9e5af4d5)
+2026-12-15 05:54:25 mux: LENGTH PASS  video 72.6667 s (2180 frames) vs voice 72.64 s: 0.8 frames
+2026-12-15 05:54:25 mux: ok
+2026-12-15 05:54:25 qa: running
+2026-12-15 05:54:30 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 05:57:23 qa: running
+2026-12-15 05:57:23 qa: ok
+2026-12-15 05:57:28 headless qa: exit 0 in 178s session 01a276fa-b3a4-7231-9ddb-f3ef9a36aaaf -> 20261215-055728_qa.jsonl
+2026-12-15 05:57:28 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 05:58:34 seo: running
+2026-12-15 05:58:34 seo: title "হেডফোন কীভাবে শব্দ দিয়ে শব্দ কমায়? | Noise-Cancelling Headphone" (65 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-15 05:58:34 seo: ok
+2026-12-15 05:58:38 headless seo: exit 0 in 70s session 01a276fd-6817-74b0-9b74-86e6ecb8d3b1 -> 20261215-055838_seo.jsonl
+2026-12-15 05:58:38 deliver: running
+2026-12-15 05:58:40 deliver: deliver/35_noise_cancelling_headphones
+2026-12-15 05:58:41 deliver: ok

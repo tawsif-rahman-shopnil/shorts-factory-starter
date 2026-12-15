@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 20:12:10",
+  "inputs": {
+    "words.json": "e7dc230262ce3a174af40c8dbdbb5f60",
+    "script.txt": "49fd73c153be1b5725141438ed89c3d8",
+    "plan.md": "f8256ba26fdf1dc1e99cec993b36eec5"
+  },
+  "outputs": {
+    "beats": 14,
+    "story": "19_could_see_wifi"
+  },
+  "note": ""
+}

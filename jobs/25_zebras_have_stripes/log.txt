@@ -1,0 +1,164 @@
+2026-12-13 07:16:46 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 701 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:17:06 voice: wrote inbox/25.mp3 (1103037 bytes, md5 5bdf7400c60e4a4465f9a250fc0fe6d1) in 20s, timestamps yes
+2026-12-13 08:19:13 ingest: running
+2026-12-13 08:19:13 ingest: voice.mp3 mp3 44100 Hz 1 ch 68.880 s md5 5bdf7400c60e4a4465f9a250fc0fe6d1
+2026-12-13 08:19:13 ingest: ok
+2026-12-13 08:19:13 align: running
+2026-12-13 08:19:13 align (elevenlabs_tts): 111 words, 47 captions, 1 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:13 align: ok
+2026-12-13 08:19:13 plan: running
+2026-12-13 08:19:13 headless: claude -p for plan
+2026-12-13 08:19:15 headless plan: exit 1 in 2s session a490233b-db8c-43a5-b6e8-cc9c0fcbdc37 -> 20261213-081915_plan.json
+2026-12-13 08:19:15 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 23:40:04 plan: running
+2026-12-14 23:40:04 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 23:43:55 plan: running
+2026-12-14 23:43:55 plan: ok
+2026-12-14 23:44:00 headless plan: exit 0 in 236s session 01a275a3-e167-7eb3-bdae-066776ac02a2 -> 20261214-234400_plan.jsonl
+2026-12-14 23:44:00 build: running
+2026-12-14 23:44:00 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 00:02:23 build: running
+2026-12-15 00:02:23 build: ok
+2026-12-15 00:02:27 headless build: exit 0 in 1107s session 01a275a7-7bdc-7f43-a9b0-ec88e7511f2e -> 20261215-000227_build.jsonl
+2026-12-15 00:02:27 gates: running
+2026-12-15 00:03:55 gates: 94 hard, 1 warnings, 148 probe stills -> gates_report.md
+2026-12-15 00:03:55 FAIL gates: 94 hard gate failures (COPLANAR, PROPVIS) - see jobs/25_zebras_have_stripes/gates_report.md; back to build
+2026-12-15 00:03:55 gates failed: headless build fix 1
+2026-12-15 00:03:55 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 00:10:17 build: running
+2026-12-15 00:10:17 build: ok
+2026-12-15 00:10:17 gates: running
+2026-12-15 00:10:18 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/66585.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/66585.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 00:13:36 build: running
+2026-12-15 00:13:36 build: ok
+2026-12-15 00:13:36 gates: running
+2026-12-15 00:13:36 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/66713.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/66713.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 00:14:10 headless build: exit 0 in 615s session 01a275b9-ba55-7063-ba50-cb8d7600c926 -> 20261215-001410_build.jsonl
+2026-12-15 00:14:10 gates: running
+2026-12-15 00:15:37 gates: 0 hard, 1 warnings, 151 probe stills -> gates_report.md
+2026-12-15 00:15:37 gates: ok
+2026-12-15 00:15:37 stills: running
+2026-12-15 00:15:58 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 00:20:55 build: running
+2026-12-15 00:20:55 build: ok
+2026-12-15 00:20:55 gates: running
+2026-12-15 00:20:55 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/68800.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/68800.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 00:22:44 headless stills: exit 0 in 406s session 01a275c4-c257-7f13-b18a-79ce2e05a447 -> 20261215-002244_stills.jsonl
+2026-12-15 00:22:44 stills: running
+2026-12-15 00:22:44 FAIL stills: FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/25_zebras_have_stripes/gates/probe_frames.json'
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/gates.py", line 194, in run_stage
+    raise StageFail(f'{len(allh)} hard gate failures ({", ".join(kinds)}) - see jobs/{job.id}/gates_report.md; back to build')
+factory.common.StageFail: 94 hard gate failures (COPLANAR, PROPVIS) - see jobs/25_zebras_have_stripes/gates_report.md; back to build
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 30, in run_stage
+    fr = frames(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 11, in frames
+    pf = json.loads((job.work / 'gates' / 'probe_frames.json').read_text())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/25_zebras_have_stripes/gates/probe_frames.json'
+
+2026-12-15 15:17:53 gates: running
+2026-12-15 15:19:27 gates: 0 hard, 1 warnings, 153 probe stills -> gates_report.md
+2026-12-15 15:19:27 gates: ok
+2026-12-15 15:19:27 stills: running
+2026-12-15 15:19:49 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 15:21:37 stills: running
+2026-12-15 15:21:37 stills: ok
+2026-12-15 15:21:42 headless stills: exit 0 in 113s session 01a27900-429a-7f71-ade5-10b816f03fc2 -> 20261215-152142_stills.jsonl
+2026-12-15 15:21:42 render: running
+2026-12-15 15:21:44 render: 2067 frames, 0 kept, 2067 to render (first render)
+2026-12-15 15:23:04 render: 2067 frames in 1.3 min (1546 frames/min, 10 workers)
+2026-12-15 15:23:04 render: ok
+2026-12-15 15:23:04 mux: running
+2026-12-15 15:23:33 mux: AUDIO  PASS  1 audio stream (mp3), 2638/2638 packets identical to the voice, decoded PCM identical (md5 6294df26b65cbbdb05f664ad1773380e)
+2026-12-15 15:23:33 mux: LENGTH PASS  video 68.9 s (2067 frames) vs voice 68.88 s: 0.6 frames
+2026-12-15 15:23:33 mux: ok
+2026-12-15 15:23:33 qa: running
+2026-12-15 15:23:39 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 15:26:30 qa: running
+2026-12-15 15:26:30 qa: ok
+2026-12-15 15:26:36 headless qa: exit 0 in 177s session 01a27903-c51c-7862-aab5-8ff41ee0fa7d -> 20261215-152636_qa.jsonl
+2026-12-15 15:26:36 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 15:27:56 seo: running
+2026-12-15 15:27:56 seo: title "জেব্রার গায়ে এত ডোরা কেন?" (26 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-15 15:27:56 seo: ok
+2026-12-15 15:28:01 headless seo: exit 0 in 85s session 01a27906-76a9-7a12-abcc-21f5ac294c5c -> 20261215-152801_seo.jsonl
+2026-12-15 15:28:01 deliver: running
+2026-12-15 15:28:03 deliver: deliver/25_zebras_have_stripes
+2026-12-15 15:28:03 deliver: ok

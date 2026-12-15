@@ -1,0 +1,22 @@
+{
+  "audio_streams": 1,
+  "video_streams": 1,
+  "voice_packets": 2742,
+  "mp4_packets": 2742,
+  "packets_identical": 2742,
+  "codec": "mp3",
+  "pcm_md5_voice": "23a1a415c6fd7b85e329e6b7704f7908",
+  "pcm_md5_mp4": "23a1a415c6fd7b85e329e6b7704f7908",
+  "pcm_bytes_voice": 6315120,
+  "pcm_bytes_mp4": 6315120,
+  "frames": 2148,
+  "video_s": 71.6,
+  "voice_s": 71.6,
+  "end_diff_frames": 0.0,
+  "size": "1080x1920",
+  "pix_fmt": "yuv420p",
+  "fps": "30/1",
+  "vcodec": "h264",
+  "fails": [],
+  "extra_frames_ignored": []
+}

@@ -1,0 +1,191 @@
+2026-12-13 07:13:15 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 787 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:13:37 voice: wrote inbox/15.mp3 (1137727 bytes, md5 ca071632484d7fad4ace57bb42df4bc5) in 21s, timestamps yes
+2026-12-13 08:18:56 ingest: running
+2026-12-13 08:18:56 ingest: voice.mp3 mp3 44100 Hz 1 ch 71.040 s md5 ca071632484d7fad4ace57bb42df4bc5
+2026-12-13 08:18:56 ingest: ok
+2026-12-13 08:18:56 align: running
+2026-12-13 08:18:56 align (elevenlabs_tts): 133 words, 55 captions, 2 CAPWIDE warnings, 0 notes
+2026-12-13 08:18:56 align: ok
+2026-12-13 08:18:56 plan: running
+2026-12-13 08:18:56 headless: claude -p for plan
+2026-12-13 08:18:58 headless plan: exit 1 in 2s session 41d73dfd-aede-427c-95e0-cf3e31849086 -> 20261213-081858_plan.json
+2026-12-13 08:18:58 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 13:39:34 plan: running
+2026-12-14 13:39:34 headless: Google Antigravity (gemini-4-hydrogen-high) for plan
+2026-12-14 13:39:41 headless plan: exit 3 in 7s session e4e326e8-59db-48f2-bf82-1267739e4215 -> 20261214-133941_plan.json
+2026-12-14 13:39:41 FAIL plan: Google Antigravity failed during plan (exit 3): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 167h15m38s.
+2026-12-14 17:37:33 plan: running
+2026-12-14 17:37:33 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 17:40:55 plan: running
+2026-12-14 17:40:55 plan: ok
+2026-12-14 17:40:59 headless plan: exit 0 in 206s session 01a27457-ff85-7123-9cfb-a8fa91cdf5d2 -> 20261214-174059_plan.jsonl
+2026-12-14 17:40:59 build: running
+2026-12-14 17:40:59 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 17:58:47 build: running
+2026-12-14 17:58:47 build: ok
+2026-12-14 17:58:52 headless build: exit 0 in 1073s session 01a2745b-24a3-72d0-b04f-2b844b643641 -> 20261214-175852_build.jsonl
+2026-12-14 17:58:52 gates: running
+2026-12-14 17:59:38 gates: 6 hard, 2 warnings, 75 probe stills -> gates_report.md
+2026-12-14 17:59:38 FAIL gates: 6 hard gate failures (COPLANAR) - see jobs/15_moon_disappeared_tonight/gates_report.md; back to build
+2026-12-14 17:59:38 gates failed: headless build fix 1
+2026-12-14 17:59:38 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 18:01:05 build: running
+2026-12-14 18:01:05 build: ok
+2026-12-14 18:01:05 gates: running
+2026-12-14 18:01:05 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/18860.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/18860.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 18:05:31 build: running
+2026-12-14 18:05:31 build: ok
+2026-12-14 18:05:39 headless build: exit 0 in 361s session 01a2746c-3778-7013-ae85-ee02aeba690f -> 20261214-180539_build.jsonl
+2026-12-14 18:05:39 gates: running
+2026-12-14 18:06:21 gates: 0 hard, 2 warnings, 75 probe stills -> gates_report.md
+2026-12-14 18:06:21 gates: ok
+2026-12-14 18:06:21 stills: running
+2026-12-14 18:06:40 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 18:11:29 build: running
+2026-12-14 18:11:29 build: ok
+2026-12-14 18:11:29 gates: running
+2026-12-14 18:11:29 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/20536.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/20536.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 18:12:26 headless stills: exit 0 in 345s session 01a27472-a850-7bf2-ba53-63b63a1c17d0 -> 20261214-181226_stills.jsonl
+2026-12-14 18:12:26 stills: running
+2026-12-14 18:12:26 FAIL stills: FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/15_moon_disappeared_tonight/gates/probe_frames.json'
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/gates.py", line 194, in run_stage
+    raise StageFail(f'{len(allh)} hard gate failures ({", ".join(kinds)}) - see jobs/{job.id}/gates_report.md; back to build')
+factory.common.StageFail: 6 hard gate failures (COPLANAR) - see jobs/15_moon_disappeared_tonight/gates_report.md; back to build
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 30, in run_stage
+    fr = frames(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 11, in frames
+    pf = json.loads((job.work / 'gates' / 'probe_frames.json').read_text())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/15_moon_disappeared_tonight/gates/probe_frames.json'
+
+2026-12-15 14:17:48 gates: running
+2026-12-15 14:18:34 gates: 0 hard, 2 warnings, 77 probe stills -> gates_report.md
+2026-12-15 14:18:34 gates: ok
+2026-12-15 14:18:34 stills: running
+2026-12-15 14:18:54 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 14:20:14 stills: running
+2026-12-15 14:20:14 stills: ok
+2026-12-15 14:20:19 headless stills: exit 0 in 85s session 01a278c8-7b27-7233-b887-92da3f78b52e -> 20261215-142019_stills.jsonl
+2026-12-15 14:20:19 render: running
+2026-12-15 14:20:20 render: 2132 frames, 0 kept, 2132 to render (first render)
+2026-12-15 14:21:20 render: 2132 frames in 1.0 min (2121 frames/min, 10 workers)
+2026-12-15 14:21:20 render: ok
+2026-12-15 14:21:20 mux: running
+2026-12-15 14:21:44 mux: AUDIO  PASS  1 audio stream (mp3), 2721/2721 packets identical to the voice, decoded PCM identical (md5 688eda2c83785133217a4a404c088d9a)
+2026-12-15 14:21:44 mux: LENGTH PASS  video 71.0667 s (2132 frames) vs voice 71.04 s: 0.8 frames
+2026-12-15 14:21:44 mux: ok
+2026-12-15 14:21:45 qa: running
+2026-12-15 14:21:49 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 14:26:05 build: running
+2026-12-15 14:26:05 build: ok
+2026-12-15 14:26:05 gates: running
+2026-12-15 14:26:05 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/66247.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/66247.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 14:28:54 headless qa: exit 0 in 425s session 01a278cb-291a-7171-972a-ffcf5c7b8b6e -> 20261215-142854_qa.jsonl
+2026-12-15 14:28:54 qa: running
+2026-12-15 14:28:54 qa: waiting for the agent
+2026-12-15 20:36:06 gates: running
+2026-12-15 20:36:56 gates: 0 hard, 2 warnings, 77 probe stills -> gates_report.md
+2026-12-15 20:36:56 gates: ok
+2026-12-15 20:36:56 stills: running
+2026-12-15 20:37:16 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 20:38:48 stills: running
+2026-12-15 20:38:48 stills: ok
+2026-12-15 20:38:53 headless stills: exit 0 in 97s session 01a27a22-e3bd-7360-a8cf-42ef5be2a696 -> 20261215-203853_stills.jsonl
+2026-12-15 20:38:54 render: running
+2026-12-15 20:38:54 render: 2132 frames, 2057 kept, 75 to render (75 frames changed state)
+2026-12-15 20:39:15 render: 75 frames in 0.3 min (225 frames/min, 2 workers)
+2026-12-15 20:39:15 render: ok
+2026-12-15 20:39:15 mux: running
+2026-12-15 20:39:40 mux: AUDIO  PASS  1 audio stream (mp3), 2721/2721 packets identical to the voice, decoded PCM identical (md5 688eda2c83785133217a4a404c088d9a)
+2026-12-15 20:39:40 mux: LENGTH PASS  video 71.0667 s (2132 frames) vs voice 71.04 s: 0.8 frames
+2026-12-15 20:39:40 mux: ok
+2026-12-15 20:39:41 qa: running
+2026-12-15 20:39:45 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 20:42:14 qa: running
+2026-12-15 20:42:14 qa: ok
+2026-12-15 20:42:18 headless qa: exit 0 in 153s session 01a27a25-2a90-7c32-b41b-58c4d0a302fb -> 20261215-204218_qa.jsonl
+2026-12-15 20:42:18 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 20:43:19 seo: running
+2026-12-15 20:43:19 seo: title "আজ রাত থেকে চাঁদ না থাকলে পৃথিবীর কী হবে?" (41 chars), 5 hashtags, 12 tags, 0 warnings
+2026-12-15 20:43:19 seo: ok
+2026-12-15 20:43:25 headless seo: exit 0 in 67s session 01a27a27-809e-74d1-b61d-b5fed8a2125d -> 20261215-204325_seo.jsonl
+2026-12-15 20:43:25 deliver: running
+2026-12-15 20:43:27 deliver: deliver/15_moon_disappeared_tonight
+2026-12-15 20:43:27 deliver: ok

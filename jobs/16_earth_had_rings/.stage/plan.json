@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 18:16:13",
+  "inputs": {
+    "words.json": "f0b6a9fcafc7facee6d9bfe5238e23ca",
+    "script.txt": "f16d0744f114fd6ef902a0e71da775d2",
+    "plan.md": "da1e0591aac895591e6f34d749f44d74"
+  },
+  "outputs": {
+    "beats": 17,
+    "story": "16_earth_had_rings"
+  },
+  "note": ""
+}

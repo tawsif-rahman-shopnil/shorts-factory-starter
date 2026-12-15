@@ -1,0 +1,18 @@
+{
+  "stage": "align",
+  "ok": true,
+  "at": "2026-12-13 08:19:31",
+  "inputs": {
+    "voice": "225a567ca4710055391fbea722b001a3",
+    "script.txt": "6594b4688bfda7dd93356305de0e85d1",
+    "aligner": "pauses",
+    "align_bn.py": "e7ae19d31c3aa7735a43be40582ebc85",
+    "tts_alignment": "e59ea97fa3c1348ceeb1102e171069e4"
+  },
+  "outputs": {
+    "words.json": "a449a204d171cb974d0b3545c9c7c097",
+    "captions": 55,
+    "capwide": 1
+  },
+  "note": ""
+}

@@ -1,0 +1,99 @@
+2026-12-13 07:17:48 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 803 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:18:13 voice: wrote inbox/28.mp3 (1090498 bytes, md5 ef5139001193821be724a8128d9c8601) in 25s, timestamps yes
+2026-12-13 08:19:19 ingest: running
+2026-12-13 08:19:19 ingest: voice.mp3 mp3 44100 Hz 1 ch 68.080 s md5 ef5139001193821be724a8128d9c8601
+2026-12-13 08:19:19 ingest: ok
+2026-12-13 08:19:19 align: running
+2026-12-13 08:19:19 align (elevenlabs_tts): 144 words, 59 captions, 1 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:19 align: ok
+2026-12-13 08:19:19 plan: running
+2026-12-13 08:19:19 headless: claude -p for plan
+2026-12-13 08:19:21 headless plan: exit 1 in 2s session 8f5dede0-ccb9-43d6-a95a-11d7e61b44e2 -> 20261213-081921_plan.json
+2026-12-13 08:19:21 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-15 01:30:20 plan: running
+2026-12-15 01:30:20 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-15 01:33:59 plan: running
+2026-12-15 01:33:59 plan: ok
+2026-12-15 01:34:04 headless plan: exit 0 in 223s session 01a27608-d7d4-71c3-ab21-7a6d640359ce -> 20261215-013404_plan.jsonl
+2026-12-15 01:34:04 build: running
+2026-12-15 01:34:04 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 01:53:27 build: running
+2026-12-15 01:53:27 build: ok
+2026-12-15 01:53:33 headless build: exit 0 in 1169s session 01a2760c-4097-7430-b3df-d0b69771ca3d -> 20261215-015333_build.jsonl
+2026-12-15 01:53:33 gates: running
+2026-12-15 01:55:03 gates: 0 hard, 1 warnings, 145 probe stills -> gates_report.md
+2026-12-15 01:55:03 gates: ok
+2026-12-15 01:55:03 stills: running
+2026-12-15 01:55:22 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 01:58:29 build: running
+2026-12-15 01:58:29 build: ok
+2026-12-15 01:58:29 gates: running
+2026-12-15 01:58:29 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/81196.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/81196.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 02:00:24 headless stills: exit 0 in 302s session 01a2761f-c1fa-7a70-9a5b-d16157b0a6b0 -> 20261215-020024_stills.jsonl
+2026-12-15 02:00:24 stills: running
+2026-12-15 02:00:24 FAIL stills: FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/28_time_feels_faster/gates/probe_frames.json'
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 30, in run_stage
+    fr = frames(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 11, in frames
+    pf = json.loads((job.work / 'gates' / 'probe_frames.json').read_text())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/28_time_feels_faster/gates/probe_frames.json'
+
+2026-12-15 15:40:06 gates: running
+2026-12-15 15:41:35 gates: 0 hard, 1 warnings, 141 probe stills -> gates_report.md
+2026-12-15 15:41:35 gates: ok
+2026-12-15 15:41:35 stills: running
+2026-12-15 15:41:55 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 15:43:37 stills: running
+2026-12-15 15:43:37 stills: ok
+2026-12-15 15:43:44 headless stills: exit 0 in 109s session 01a27914-7cbd-7d00-9b74-fd8ae0cbc576 -> 20261215-154344_stills.jsonl
+2026-12-15 15:43:44 render: running
+2026-12-15 15:43:45 render: 2043 frames, 0 kept, 2043 to render (first render)
+2026-12-15 15:44:46 render: 2043 frames in 1.0 min (2034 frames/min, 10 workers)
+2026-12-15 15:44:46 render: ok
+2026-12-15 15:44:46 mux: running
+2026-12-15 15:45:15 mux: AUDIO  PASS  1 audio stream (mp3), 2608/2608 packets identical to the voice, decoded PCM identical (md5 c46a83bc7cdad889cea5c69e851686af)
+2026-12-15 15:45:15 mux: LENGTH PASS  video 68.1 s (2043 frames) vs voice 68.08 s: 0.6 frames
+2026-12-15 15:45:15 mux: ok
+2026-12-15 15:45:15 qa: running
+2026-12-15 15:45:21 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 15:48:23 qa: running
+2026-12-15 15:48:23 qa: ok
+2026-12-15 15:48:28 headless qa: exit 0 in 187s session 01a27917-a1f9-7fb0-9327-539a131c2102 -> 20261215-154828_qa.jsonl
+2026-12-15 15:48:28 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 15:49:41 seo: running
+2026-12-15 15:49:41 seo: title "বয়স বাড়লে কেন মনে হয় সময় এত দ্রুত কেটে যায়?" (48 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-15 15:49:41 seo: ok
+2026-12-15 15:49:46 headless seo: exit 0 in 78s session 01a2791a-7cfc-7483-b2ca-bb06f7e64e57 -> 20261215-154946_seo.jsonl
+2026-12-15 15:49:46 deliver: running
+2026-12-15 15:49:48 deliver: deliver/28_time_feels_faster
+2026-12-15 15:49:49 deliver: ok

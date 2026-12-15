@@ -1,0 +1,84 @@
+2026-12-13 07:22:04 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 726 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:22:26 voice: wrote inbox/40.mp3 (1128950 bytes, md5 dfe8752a1adaff553c5214cd52def00d) in 22s, timestamps yes
+2026-12-13 08:19:40 ingest: running
+2026-12-13 08:19:40 ingest: voice.mp3 mp3 44100 Hz 1 ch 70.480 s md5 dfe8752a1adaff553c5214cd52def00d
+2026-12-13 08:19:40 ingest: ok
+2026-12-13 08:19:40 align: running
+2026-12-13 08:19:40 align (elevenlabs_tts): 131 words, 58 captions, 1 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:40 align: ok
+2026-12-13 08:19:40 plan: running
+2026-12-13 08:19:40 headless: claude -p for plan
+2026-12-13 08:19:42 headless plan: exit 1 in 2s session cb94ecdb-ea88-402f-b79a-69e5dd691bbf -> 20261213-081942_plan.json
+2026-12-13 08:19:42 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-15 08:13:04 plan: running
+2026-12-15 08:13:04 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-15 08:18:07 plan: running
+2026-12-15 08:18:07 plan: ok
+2026-12-15 08:18:11 headless plan: exit 0 in 307s session 01a27779-8ed3-7050-a873-71636ebc836a -> 20261215-081811_plan.jsonl
+2026-12-15 08:18:11 build: running
+2026-12-15 08:18:11 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 08:37:51 build: running
+2026-12-15 08:37:51 build: ok
+2026-12-15 08:37:56 headless build: exit 0 in 1184s session 01a2777e-3e6a-7db3-9d08-f564279ab2d0 -> 20261215-083756_build.jsonl
+2026-12-15 08:37:56 gates: running
+2026-12-15 08:39:30 gates: 5 hard, 1 warnings, 166 probe stills -> gates_report.md
+2026-12-15 08:39:30 FAIL gates: 5 hard gate failures (CAMJUMP, VOID) - see jobs/40_100_000_tonne/gates_report.md; back to build
+2026-12-15 08:39:30 gates failed: headless build fix 1
+2026-12-15 08:39:30 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 08:42:22 build: running
+2026-12-15 08:42:22 build: ok
+2026-12-15 08:42:22 gates: running
+2026-12-15 08:42:23 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/40850.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/40850.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 08:46:24 build: running
+2026-12-15 08:46:24 build: ok
+2026-12-15 08:46:30 headless build: exit 0 in 421s session 01a27791-bf2d-7703-a108-1d1259b26d80 -> 20261215-084630_build.jsonl
+2026-12-15 08:46:30 gates: running
+2026-12-15 08:47:58 gates: 0 hard, 1 warnings, 166 probe stills -> gates_report.md
+2026-12-15 08:47:58 gates: ok
+2026-12-15 08:47:58 stills: running
+2026-12-15 08:48:17 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 08:51:12 stills: running
+2026-12-15 08:51:12 stills: ok
+2026-12-15 08:51:17 headless stills: exit 0 in 180s session 01a27799-ccaa-7d43-8e1e-3a0d473370fd -> 20261215-085117_stills.jsonl
+2026-12-15 08:51:17 render: running
+2026-12-15 08:51:18 render: 2115 frames, 0 kept, 2115 to render (first render)
+2026-12-15 08:52:19 render: 2115 frames in 1.0 min (2107 frames/min, 10 workers)
+2026-12-15 08:52:19 render: ok
+2026-12-15 08:52:19 mux: running
+2026-12-15 08:52:48 mux: AUDIO  PASS  1 audio stream (mp3), 2700/2700 packets identical to the voice, decoded PCM identical (md5 5b03d5fd70d688610a59aed5cc17ccc6)
+2026-12-15 08:52:48 mux: LENGTH PASS  video 70.5 s (2115 frames) vs voice 70.48 s: 0.6 frames
+2026-12-15 08:52:48 mux: ok
+2026-12-15 08:52:48 qa: running
+2026-12-15 08:52:54 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 08:53:59 qa: running
+2026-12-15 08:53:59 qa: ok
+2026-12-15 08:54:04 headless qa: exit 0 in 70s session 01a2779e-0789-7321-9147-ae3a16344ac2 -> 20261215-085404_qa.jsonl
+2026-12-15 08:54:04 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 08:55:06 seo: running
+2026-12-15 08:55:06 seo: title "পেরেক ডোবে, ১ লাখ টনের লোহার জাহাজ ভাসে কীভাবে?" (47 chars), 4 hashtags, 13 tags, 0 warnings
+2026-12-15 08:55:06 seo: ok
+2026-12-15 08:55:11 headless seo: exit 0 in 67s session 01a2779f-1770-70f1-8c5c-7d57d8d634fd -> 20261215-085511_seo.jsonl
+2026-12-15 08:55:11 deliver: running
+2026-12-15 08:55:13 deliver: deliver/40_100_000_tonne
+2026-12-15 08:55:13 deliver: ok

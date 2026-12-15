@@ -1,0 +1,283 @@
+2026-12-13 07:10:24 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 743 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:10:44 voice: wrote inbox/07.mp3 (1094260 bytes, md5 1690b4bc129747decce41cd3acf479d8) in 20s, timestamps yes
+2026-12-13 08:18:41 ingest: running
+2026-12-13 08:18:41 ingest: voice.mp3 mp3 44100 Hz 1 ch 68.320 s md5 1690b4bc129747decce41cd3acf479d8
+2026-12-13 08:18:41 ingest: ok
+2026-12-13 08:18:41 align: running
+2026-12-13 08:18:41 align (elevenlabs_tts): 130 words, 52 captions, 2 CAPWIDE warnings, 0 notes
+2026-12-13 08:18:41 align: ok
+2026-12-13 08:18:41 plan: running
+2026-12-13 08:18:41 headless: claude -p for plan
+2026-12-13 08:18:42 headless plan: exit 1 in 2s session 94ef3b1f-302e-4e56-b8bc-ae46d889cb64 -> 20261213-081842_plan.json
+2026-12-13 08:18:42 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 05:32:24 plan: running
+2026-12-14 05:32:24 headless: claude -p for plan
+2026-12-14 05:33:52 plan: running
+2026-12-14 05:33:52 plan: ok
+2026-12-14 05:33:54 headless plan: exit 0 in 90s session 0f039570-03aa-485c-931a-a5ff6dbffc66 -> 20261214-053354_plan.json
+2026-12-14 05:33:54 build: running
+2026-12-14 05:33:54 headless: claude -p for build
+2026-12-14 05:48:06 build: running
+2026-12-14 05:48:06 build: ok
+2026-12-14 05:48:16 headless build: exit 0 in 862s session a8daa37e-a871-4548-91d2-9ff53c6f5155 -> 20261214-054816_build.json
+2026-12-14 05:48:16 gates: running
+2026-12-14 05:58:26 FAIL gates: command failed (1): node src/engine/tools/probe_stills.mjs /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/bundle /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/probe 0,41,46,56,69,81,82,133,184,185,204,223,245,246,250,253,276,290,304,305,341,347,362,376,
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error: Timed out after 600000ms while setting up the headless browser.
+This could be because the you specified takes a long time to load (or network resources that it includes like fonts) or because the browser is not responding.
+    at Timeout.<anonymous> (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/@remotion/renderer/dist/esm/index.mjs:19025:18)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+
+Node.js v26.8.2
+
+2026-12-14 05:58:26 gates failed: headless build fix 1
+2026-12-14 05:58:26 headless: claude -p for build
+2026-12-14 05:58:41 gates: running
+2026-12-14 06:08:46 FAIL gates: command failed (1): node src/engine/tools/probe_stills.mjs /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/bundle /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/probe 0,41,46,56,69,81,82,133,184,185,204,223,245,246,250,253,276,290,304,305,341,347,362,376,
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error: Timed out after 600000ms while setting up the headless browser.
+This could be because the you specified takes a long time to load (or network resources that it includes like fonts) or because the browser is not responding.
+    at Timeout.<anonymous> (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/@remotion/renderer/dist/esm/index.mjs:19025:18)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+
+Node.js v26.8.2
+
+2026-12-14 06:08:58 headless build: exit 0 in 632s session 00b15160-bdf2-44a9-a0f4-baf46f7330b3 -> 20261214-060858_build.json
+2026-12-14 06:08:58 gates: running
+2026-12-14 06:19:03 FAIL gates: command failed (1): node src/engine/tools/probe_stills.mjs /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/bundle /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/probe 0,41,46,56,69,81,82,133,184,185,204,223,245,246,250,253,276,290,304,305,341,347,362,376,
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error: Timed out after 600000ms while setting up the headless browser.
+This could be because the you specified takes a long time to load (or network resources that it includes like fonts) or because the browser is not responding.
+    at Timeout.<anonymous> (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/@remotion/renderer/dist/esm/index.mjs:19025:18)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+
+Node.js v26.8.2
+
+2026-12-14 06:19:03 gates failed: headless build fix 2
+2026-12-14 06:19:03 headless: claude -p for build
+2026-12-14 06:23:00 headless build: exit 0 in 236s session 4ede11f4-d8bc-42d4-b94f-a3f74034fc83 -> 20261214-062300_build.json
+2026-12-14 06:23:00 gates: running
+2026-12-14 06:33:05 FAIL gates: command failed (1): node src/engine/tools/probe_stills.mjs /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/bundle /Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/probe 0,41,46,56,69,81,82,133,184,185,204,223,245,246,250,253,276,290,304,305,341,347,362,376,
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+Error: Timed out after 600000ms while setting up the headless browser.
+This could be because the you specified takes a long time to load (or network resources that it includes like fonts) or because the browser is not responding.
+    at Timeout.<anonymous> (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/@remotion/renderer/dist/esm/index.mjs:19025:18)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+
+Node.js v26.8.2
+
+2026-12-14 13:36:15 build: running
+2026-12-14 13:36:15 build: ok
+2026-12-14 13:36:15 gates: running
+2026-12-14 13:37:36 gates: 7 hard, 25 warnings, 98 probe stills -> gates_report.md
+2026-12-14 13:37:36 FAIL gates: 7 hard gate failures (LIMBPOP, PROPVIS) - see jobs/07_mountain_man_bihar/gates_report.md; back to build
+2026-12-14 13:37:36 gates failed: headless build fix 1
+2026-12-14 13:37:36 headless: Google Antigravity (gemini-4-hydrogen-high) for build
+2026-12-14 13:37:43 headless build: exit 3 in 8s session c46217cc-6a41-4a4f-87a3-15f23744f9fb -> 20261214-133743_build.json
+2026-12-14 13:37:43 FAIL build: Google Antigravity failed during build (exit 3): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 167h17m36s.
+2026-12-14 14:27:05 gates: running
+2026-12-14 14:28:25 gates: 7 hard, 25 warnings, 98 probe stills -> gates_report.md
+2026-12-14 14:28:25 FAIL gates: 7 hard gate failures (LIMBPOP, PROPVIS) - see jobs/07_mountain_man_bihar/gates_report.md; back to build
+2026-12-14 14:28:25 gates failed: headless build fix 1
+2026-12-14 14:28:25 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 14:35:56 build: running
+2026-12-14 14:35:56 build: ok
+2026-12-14 14:35:56 gates: running
+2026-12-14 14:35:56 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/89577.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/89577.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 14:39:00 gates: running
+2026-12-14 14:39:00 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /private/tmp/shorts07-62vg_eti/tsx-501/89756.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/private/tmp/shorts07-62vg_eti/tsx-501/89756.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 14:40:21 build: running
+2026-12-14 14:40:21 build: ok
+2026-12-14 14:40:21 gates: running
+2026-12-14 14:40:21 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/89807.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/89807.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 14:41:05 headless build: exit 0 in 760s session 01a273aa-d475-7ef2-802e-b36a7d1ee09a -> 20261214-144105_build.jsonl
+2026-12-14 14:41:05 gates: running
+2026-12-14 14:42:20 gates: 0 hard, 6 warnings, 97 probe stills -> gates_report.md
+2026-12-14 14:42:20 gates: ok
+2026-12-14 14:42:20 stills: running
+2026-12-14 14:42:45 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 14:51:25 build: running
+2026-12-14 14:51:25 build: ok
+2026-12-14 14:51:25 gates: running
+2026-12-14 14:51:25 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/91635.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/91635.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 14:54:58 build: running
+2026-12-14 14:54:58 build: ok
+2026-12-14 14:54:58 gates: running
+2026-12-14 14:54:58 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/91932.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/91932.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 14:55:27 headless stills: exit 0 in 762s session 01a273b7-f5f6-7703-a02a-1cd74e665ef3 -> 20261214-145527_stills.jsonl
+2026-12-14 14:55:27 stills: running
+2026-12-14 14:55:27 FAIL stills: FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/probe_frames.json'
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/gates.py", line 194, in run_stage
+    raise StageFail(f'{len(allh)} hard gate failures ({", ".join(kinds)}) - see jobs/{job.id}/gates_report.md; back to build')
+factory.common.StageFail: 7 hard gate failures (LIMBPOP, PROPVIS) - see jobs/07_mountain_man_bihar/gates_report.md; back to build
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 30, in run_stage
+    fr = frames(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 11, in frames
+    pf = json.loads((job.work / 'gates' / 'probe_frames.json').read_text())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/07_mountain_man_bihar/gates/probe_frames.json'
+
+2026-12-15 13:59:12 gates: running
+2026-12-15 14:00:32 gates: 0 hard, 6 warnings, 97 probe stills -> gates_report.md
+2026-12-15 14:00:32 gates: ok
+2026-12-15 14:00:32 stills: running
+2026-12-15 14:00:56 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 14:02:43 stills: running
+2026-12-15 14:02:43 stills: ok
+2026-12-15 14:02:50 headless stills: exit 0 in 113s session 01a278b8-0c00-7d52-a966-18b904074867 -> 20261215-140250_stills.jsonl
+2026-12-15 14:02:50 render: running
+2026-12-15 14:02:51 render: 2050 frames, 0 kept, 2050 to render (first render)
+2026-12-15 14:03:52 render: 2050 frames in 1.0 min (2043 frames/min, 10 workers)
+2026-12-15 14:03:52 render: ok
+2026-12-15 14:03:52 mux: running
+2026-12-15 14:04:17 mux: AUDIO  PASS  1 audio stream (mp3), 2617/2617 packets identical to the voice, decoded PCM identical (md5 7f65a36204552c7591736ddb4dbfd889)
+2026-12-15 14:04:17 mux: LENGTH PASS  video 68.3333 s (2050 frames) vs voice 68.32 s: 0.4 frames
+2026-12-15 14:04:18 mux: ok
+2026-12-15 14:04:18 qa: running
+2026-12-15 14:04:23 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-15 14:07:10 qa: running
+2026-12-15 14:07:10 qa: ok
+2026-12-15 14:07:16 headless qa: exit 0 in 173s session 01a278bb-3275-7921-9897-b83c30611796 -> 20261215-140716_qa.jsonl
+2026-12-15 14:07:16 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-15 14:08:26 seo: running
+2026-12-15 14:08:26 seo: title "২২ বছর ধরে পাহাড় কাটলেন কেন? | Dashrath Manjhi" (47 chars), 4 hashtags, 13 tags, 0 warnings
+2026-12-15 14:08:26 seo: ok
+2026-12-15 14:08:30 headless seo: exit 0 in 74s session 01a278bd-d5d7-7461-9a55-1fa99cff1fed -> 20261215-140830_seo.jsonl
+2026-12-15 14:08:30 deliver: running
+2026-12-15 14:08:32 deliver: deliver/07_mountain_man_bihar
+2026-12-15 14:08:32 deliver: ok

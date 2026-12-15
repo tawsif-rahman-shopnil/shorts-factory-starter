@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-15 06:34:30",
+  "inputs": {
+    "mp4": "99e8fd8a38787921018676df32726612",
+    "seo.json": "e51a91d375889ab6209733799ae4d6bf",
+    "qa.json": "d09b0d022a7f2e0d5640f5d08fe8d64a",
+    "timeline": "1fc40d2431fbc7ef3570fc26d02df982",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/36_planes_land_when/36_planes_land_when.mp4",
+    "mp4": "99e8fd8a38787921018676df32726612"
+  },
+  "note": ""
+}

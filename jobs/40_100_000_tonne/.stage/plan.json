@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-15 08:18:07",
+  "inputs": {
+    "words.json": "2eabe1013730584fbc7c3259027429ca",
+    "script.txt": "cc1f4c521bfe393b3a27b2da60eece44",
+    "plan.md": "fe7e00de6e383ccbd62e8dbbae2ceb1b"
+  },
+  "outputs": {
+    "beats": 18,
+    "story": "40_100_000_tonne"
+  },
+  "note": ""
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-13 23:39:03",
+  "inputs": {
+    "mp4": "f27faff072607adfd097ce3a1ec27c5b",
+    "seo.json": "384f62181e3df5d0bf68e9511a4922de",
+    "qa.json": "8a4264e771653120f5b79d486440341e",
+    "timeline": "7b77d2eee059c97bd25fe98cd51a5233",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "52bd4f4428ef595cefdaf24fc734c69d"
+  },
+  "outputs": {
+    "path": "deliver/01_man_survived_both/01_man_survived_both.mp4",
+    "mp4": "f27faff072607adfd097ce3a1ec27c5b"
+  },
+  "note": ""
+}

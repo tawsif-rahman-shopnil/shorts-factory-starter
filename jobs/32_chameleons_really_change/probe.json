@@ -1,0 +1,12 @@
+{
+  "file": "voice.mp3",
+  "codec": "mp3",
+  "sample_rate": 44100,
+  "channels": 1,
+  "duration": 76.0,
+  "bit_rate": 128120,
+  "container": "mp3",
+  "md5": "3f4e0cb2ca03fdd66c3be8c2083c7f76",
+  "bytes": 1217140,
+  "source": "inbox/32.mp3"
+}

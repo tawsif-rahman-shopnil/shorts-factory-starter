@@ -1,0 +1,15 @@
+{
+  "stage": "plan",
+  "ok": true,
+  "at": "2026-12-14 10:21:38",
+  "inputs": {
+    "words.json": "97ea137e00fee0ffb8726ea786112064",
+    "script.txt": "14d441a976026cf6d2e347b48f346300",
+    "plan.md": "7c4f97393596ae0e820abd50c4924179"
+  },
+  "outputs": {
+    "beats": 19,
+    "story": "10_town_that_couldnt"
+  },
+  "note": ""
+}

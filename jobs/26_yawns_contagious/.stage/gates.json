@@ -1,0 +1,14 @@
+{
+  "stage": "gates",
+  "ok": false,
+  "at": "2026-12-15 15:38:41",
+  "inputs": {
+    "story": "4036f7ba3603a616e40aaa44458fb4be08533301d1a79d533da00f521bbf89fe",
+    "words.json": "592bb0962ce0934bbfc6e8d4f3d10a0b",
+    "script.txt": "3a62106d36d34af78d01332e51a90db0",
+    "voice": "ab795fecfcc8b044288933216ce86edf",
+    "gates.py": "81224dc91c3a836a9f4c13a710cd32ad"
+  },
+  "outputs": {},
+  "note": "gates.ts did not run:\nnode:net:2306\n      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);\n                    ^\n\nError: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/2580.pipe\n    at Server.setupListenHandle [as _listen2] (node:net:2306:21)\n    at listenInCluster (node:net:2437:12)\n    at Server.listen (node:net:2579:5)\n    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174\n    at new Promise (<anonymous>)\n    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)\n    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {\n  code: 'EPERM',\n  errno: -1,\n  syscall: 'listen',\n  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/2580.pipe',\n  port: -1\n}\n\nNode.js v26.8.2\n"
+}

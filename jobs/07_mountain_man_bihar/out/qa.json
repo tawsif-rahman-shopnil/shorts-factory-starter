@@ -1,0 +1,101 @@
+{
+ "mp4": "a1bf33cf46c0d14af0dd6967e16e2ea3",
+ "hard": [],
+ "warn": [
+  [
+   "SHIMMER",
+   542,
+   "13 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   601,
+   "28 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   603,
+   "42 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   959,
+   "13 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   967,
+   "11 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   968,
+   "27 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   969,
+   "29 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   970,
+   "11 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   971,
+   "7 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   979,
+   "22 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   980,
+   "32 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   981,
+   "39 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   982,
+   "20 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1330,
+   "7 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ],
+  [
+   "SHIMMER",
+   1331,
+   "8 px (of 90x160) flip for one frame on a still camera - a blink is fine; a wall or a sign is not"
+  ]
+ ],
+ "info": {
+  "audio": {
+   "packets_identical": 2617,
+   "voice_packets": 2617,
+   "pcm_md5_mp4": "7f65a36204552c7591736ddb4dbfd889",
+   "video_s": 68.3333,
+   "voice_s": 68.32,
+   "end_diff_frames": 0.4,
+   "frames": 2050
+  },
+  "sync_ms": {
+   "max_abs": 13.3,
+   "mean": 1.3
+  },
+  "loudness": {
+   "lufs": -17.3,
+   "peak_dbfs": -0.1
+  }
+ },
+ "sheet": "abbaa4cfd198e555ccbb6b06005cb009"
+}

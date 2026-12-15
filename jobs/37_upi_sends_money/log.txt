@@ -1,0 +1,110 @@
+2026-12-13 07:21:01 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 919 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:21:27 voice: wrote inbox/37.mp3 (1325809 bytes, md5 ccb5286c7ff6034026de6e5ae5b21251) in 26s, timestamps yes
+2026-12-13 08:19:35 ingest: running
+2026-12-13 08:19:35 ingest: voice.mp3 mp3 44100 Hz 1 ch 82.800 s md5 ccb5286c7ff6034026de6e5ae5b21251
+2026-12-13 08:19:35 ingest: ok
+2026-12-13 08:19:35 align: running
+2026-12-13 08:19:35 align (elevenlabs_tts): 159 words, 68 captions, 3 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:35 align: ok
+2026-12-13 08:19:35 plan: running
+2026-12-13 08:19:35 headless: claude -p for plan
+2026-12-13 08:19:37 headless plan: exit 1 in 2s session 222e2c61-98df-4653-8848-62c72687744d -> 20261213-081937_plan.json
+2026-12-13 08:19:37 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-15 06:34:30 plan: running
+2026-12-15 06:34:30 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-15 06:38:03 plan: running
+2026-12-15 06:38:03 plan: ok
+2026-12-15 06:38:14 headless plan: exit 0 in 224s session 01a2771f-51df-7151-ad05-84d5746205a5 -> 20261215-063814_plan.jsonl
+2026-12-15 06:38:14 build: running
+2026-12-15 06:38:14 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 06:57:10 build: running
+2026-12-15 06:57:10 build: ok
+2026-12-15 06:57:16 headless build: exit 0 in 1142s session 01a27722-bba8-7450-ac72-82b0c55fde72 -> 20261215-065716_build.jsonl
+2026-12-15 06:57:16 gates: running
+2026-12-15 06:59:30 gates: 6 hard, 3 warnings, 199 probe stills -> gates_report.md
+2026-12-15 06:59:30 FAIL gates: 6 hard gate failures (COPLANAR) - see jobs/37_upi_sends_money/gates_report.md; back to build
+2026-12-15 06:59:30 gates failed: headless build fix 1
+2026-12-15 06:59:30 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 07:01:02 build: running
+2026-12-15 07:01:02 build: ok
+2026-12-15 07:01:02 gates: running
+2026-12-15 07:01:02 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/26589.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/26589.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 07:04:52 headless build: exit 0 in 322s session 01a27736-3268-7141-a1d3-4145c0de1d77 -> 20261215-070452_build.jsonl
+2026-12-15 07:04:52 gates: running
+2026-12-15 07:07:02 gates: 0 hard, 3 warnings, 199 probe stills -> gates_report.md
+2026-12-15 07:07:02 gates: ok
+2026-12-15 07:07:02 stills: running
+2026-12-15 07:07:26 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 07:11:17 build: running
+2026-12-15 07:11:17 build: ok
+2026-12-15 07:11:17 gates: running
+2026-12-15 07:11:17 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/29289.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/29289.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 07:13:19 headless stills: exit 0 in 353s session 01a2773d-7543-7980-a9ca-79468fb8ad49 -> 20261215-071319_stills.jsonl
+2026-12-15 07:13:19 stills: running
+2026-12-15 07:13:19 FAIL stills: FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/37_upi_sends_money/gates/probe_frames.json'
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/gates.py", line 194, in run_stage
+    raise StageFail(f'{len(allh)} hard gate failures ({", ".join(kinds)}) - see jobs/{job.id}/gates_report.md; back to build')
+factory.common.StageFail: 6 hard gate failures (COPLANAR) - see jobs/37_upi_sends_money/gates_report.md; back to build
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 30, in run_stage
+    fr = frames(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 11, in frames
+    pf = json.loads((job.work / 'gates' / 'probe_frames.json').read_text())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/37_upi_sends_money/gates/probe_frames.json'
+

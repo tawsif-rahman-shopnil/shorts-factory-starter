@@ -1,0 +1,144 @@
+2026-12-13 07:14:56 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 806 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:15:18 voice: wrote inbox/20.mp3 (1194152 bytes, md5 ceaac7c7c009eb7792d3915f9861023f) in 22s, timestamps yes
+2026-12-13 08:19:05 ingest: running
+2026-12-13 08:19:05 ingest: voice.mp3 mp3 44100 Hz 1 ch 74.560 s md5 ceaac7c7c009eb7792d3915f9861023f
+2026-12-13 08:19:05 ingest: ok
+2026-12-13 08:19:05 align: running
+2026-12-13 08:19:05 align (elevenlabs_tts): 133 words, 61 captions, 2 CAPWIDE warnings, 0 notes
+2026-12-13 08:19:05 align: ok
+2026-12-13 08:19:05 plan: running
+2026-12-13 08:19:05 headless: claude -p for plan
+2026-12-13 08:19:06 headless plan: exit 1 in 2s session 5c01abcd-6471-4075-8a99-a78ec0817d40 -> 20261213-081906_plan.json
+2026-12-13 08:19:06 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 20:45:10 plan: running
+2026-12-14 20:45:10 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 20:49:25 plan: running
+2026-12-14 20:49:25 plan: ok
+2026-12-14 20:49:29 headless plan: exit 0 in 259s session 01a27503-c2f7-7503-aab7-71e2a14e24c7 -> 20261214-204929_plan.jsonl
+2026-12-14 20:49:29 build: running
+2026-12-14 20:49:29 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 21:12:31 build: running
+2026-12-14 21:12:31 build: ok
+2026-12-14 21:12:35 headless build: exit 0 in 1386s session 01a27507-b736-7193-98f4-d42452eab681 -> 20261214-211235_build.jsonl
+2026-12-14 21:12:35 gates: running
+2026-12-14 21:14:24 gates: 0 hard, 2 warnings, 160 probe stills -> gates_report.md
+2026-12-14 21:14:24 gates: ok
+2026-12-14 21:14:24 stills: running
+2026-12-14 21:14:46 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 21:20:39 build: running
+2026-12-14 21:20:39 build: ok
+2026-12-14 21:20:39 gates: running
+2026-12-14 21:20:39 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/44819.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/44819.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-14 21:21:25 headless stills: exit 0 in 399s session 01a2751e-dbee-75b2-be0b-a0e9d80decf5 -> 20261214-212125_stills.jsonl
+2026-12-14 21:21:25 stills: running
+2026-12-14 21:21:25 FAIL stills: FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/20_internet_shut_down/gates/probe_frames.json'
+Traceback (most recent call last):
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/runner.py", line 78, in run_job
+    out = m.run_stage(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 30, in run_stage
+    fr = frames(job)
+  File "/Users/74w51f/Downloads/shorts-factory-starter/factory/stills.py", line 11, in frames
+    pf = json.loads((job.work / 'gates' / 'probe_frames.json').read_text())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/74w51f/Downloads/shorts-factory-starter/work/20_internet_shut_down/gates/probe_frames.json'
+
+2026-12-15 14:38:15 gates: running
+2026-12-15 14:40:20 gates: 7 hard, 2 warnings, 166 probe stills -> gates_report.md
+2026-12-15 14:40:20 FAIL gates: 7 hard gate failures (COPLANAR) - see jobs/20_internet_shut_down/gates_report.md; back to build
+2026-12-15 14:40:20 gates failed: headless build fix 1
+2026-12-15 14:40:20 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-15 14:42:44 build: running
+2026-12-15 14:42:44 build: ok
+2026-12-15 14:42:44 gates: running
+2026-12-15 14:42:45 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/75734.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/75734.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 14:45:31 headless build: exit 0 in 310s session 01a278dc-1de8-7e40-b288-676884cbbb5e -> 20261215-144531_build.jsonl
+2026-12-15 14:45:31 gates: running
+2026-12-15 14:47:21 gates: 0 hard, 2 warnings, 166 probe stills -> gates_report.md
+2026-12-15 14:47:21 gates: ok
+2026-12-15 14:47:21 stills: running
+2026-12-15 14:47:43 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 14:53:20 build: running
+2026-12-15 14:53:20 build: ok
+2026-12-15 14:53:20 gates: running
+2026-12-15 14:53:20 FAIL gates: gates.ts did not run:
+node:net:2306
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/80019.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:2306:21)
+    at listenInCluster (node:net:2437:12)
+    at Server.listen (node:net:2579:5)
+    at file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/74w51f/Downloads/shorts-factory-starter/studio/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/n1/zkpzqxss0gq0k2gfl1jdy70r0000gn/T/tsx-501/80019.pipe',
+  port: -1
+}
+
+Node.js v26.8.2
+
+2026-12-15 14:57:23 headless stills: exit 0 in 580s session 01a278e2-df66-79e3-a87d-6888d288faeb -> 20261215-145723_stills.jsonl
+2026-12-15 14:57:23 stills: running
+2026-12-15 14:57:45 stills: waiting for the agent
+2026-12-15 20:43:27 gates: running
+2026-12-15 20:45:42 gates: 0 hard, 2 warnings, 166 probe stills -> gates_report.md
+2026-12-15 20:45:42 gates: ok
+2026-12-15 20:45:42 stills: running
+2026-12-15 20:45:42 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-15 20:47:37 stills: running
+2026-12-15 20:47:37 stills: ok
+2026-12-15 20:47:44 headless stills: exit 0 in 121s session 01a27a2a-9dd9-7eb3-8322-7dbd3a149b92 -> 20261215-204744_stills.jsonl
+2026-12-15 20:47:44 render: running
+2026-12-15 20:47:54 render: 2237 frames, 0 kept, 2237 to render (first render)

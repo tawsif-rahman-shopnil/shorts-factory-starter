@@ -1,0 +1,55 @@
+2026-12-13 07:12:52 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 749 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:13:15 voice: wrote inbox/14.mp3 (1017355 bytes, md5 74840a097a2a6817ebbc058c5333e8a6) in 23s, timestamps yes
+2026-12-13 08:18:53 ingest: running
+2026-12-13 08:18:53 ingest: voice.mp3 mp3 44100 Hz 1 ch 63.520 s md5 74840a097a2a6817ebbc058c5333e8a6
+2026-12-13 08:18:53 ingest: ok
+2026-12-13 08:18:53 align: running
+2026-12-13 08:18:53 align (elevenlabs_tts): 121 words, 54 captions, 3 CAPWIDE warnings, 0 notes
+2026-12-13 08:18:53 align: ok
+2026-12-13 08:18:53 plan: running
+2026-12-13 08:18:53 headless: claude -p for plan
+2026-12-13 08:18:56 headless plan: exit 1 in 2s session ef04321a-f493-4b25-83c9-90eadbad42d1 -> 20261213-081856_plan.json
+2026-12-13 08:18:56 FAIL plan: headless plan run failed (exit 1): You've hit your 5-hour limit · resets 12pm (Asia/Dhaka)
+2026-12-14 13:39:26 plan: running
+2026-12-14 13:39:26 headless: Google Antigravity (gemini-4-hydrogen-high) for plan
+2026-12-14 13:39:34 headless plan: exit 3 in 8s session 7ac352d8-bfe5-4755-9a7b-143351797dff -> 20261214-133934_plan.json
+2026-12-14 13:39:34 FAIL plan: Google Antigravity failed during plan (exit 3): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 167h15m45s.
+2026-12-14 17:04:57 plan: running
+2026-12-14 17:04:57 headless: ChatGPT (Codex) (gpt-6.3-astra) for plan
+2026-12-14 17:08:57 plan: running
+2026-12-14 17:08:57 plan: ok
+2026-12-14 17:09:02 headless plan: exit 0 in 245s session 01a2743a-27a4-7013-a048-7c8451366770 -> 20261214-170902_plan.jsonl
+2026-12-14 17:09:02 build: running
+2026-12-14 17:09:02 headless: ChatGPT (Codex) (gpt-6.3-astra) for build
+2026-12-14 17:28:18 build: running
+2026-12-14 17:28:18 build: ok
+2026-12-14 17:28:22 headless build: exit 0 in 1160s session 01a2743d-e304-7691-99dd-06bf969becff -> 20261214-172822_build.jsonl
+2026-12-14 17:28:22 gates: running
+2026-12-14 17:29:37 gates: 0 hard, 3 warnings, 111 probe stills -> gates_report.md
+2026-12-14 17:29:37 gates: ok
+2026-12-14 17:29:37 stills: running
+2026-12-14 17:29:57 headless: ChatGPT (Codex) (gpt-6.3-astra) for stills
+2026-12-14 17:31:50 stills: running
+2026-12-14 17:31:50 stills: ok
+2026-12-14 17:31:54 headless stills: exit 0 in 117s session 01a27451-07a9-7112-8546-44094b8bdd31 -> 20261214-173154_stills.jsonl
+2026-12-14 17:31:54 render: running
+2026-12-14 17:31:55 render: 1906 frames, 0 kept, 1906 to render (first render)
+2026-12-14 17:32:56 render: 1906 frames in 1.0 min (1899 frames/min, 10 workers)
+2026-12-14 17:32:56 render: ok
+2026-12-14 17:32:56 mux: running
+2026-12-14 17:33:23 mux: AUDIO  PASS  1 audio stream (mp3), 2433/2433 packets identical to the voice, decoded PCM identical (md5 9079ca44f19f72ba2961a330966ea2b0)
+2026-12-14 17:33:23 mux: LENGTH PASS  video 63.5333 s (1906 frames) vs voice 63.52 s: 0.4 frames
+2026-12-14 17:33:23 mux: ok
+2026-12-14 17:33:23 qa: running
+2026-12-14 17:33:28 headless: ChatGPT (Codex) (gpt-6.3-astra) for qa
+2026-12-14 17:36:34 qa: running
+2026-12-14 17:36:34 qa: ok
+2026-12-14 17:36:39 headless qa: exit 0 in 191s session 01a27454-438b-74a3-8442-a58a291af1d4 -> 20261214-173639_qa.jsonl
+2026-12-14 17:36:39 headless: ChatGPT (Codex) (gpt-6.3-astra) for seo
+2026-12-14 17:37:26 seo: running
+2026-12-14 17:37:26 seo: title "ভারতে এক বছর বর্ষা না এলে কী হবে?" (33 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-14 17:37:26 seo: ok
+2026-12-14 17:37:31 headless seo: exit 0 in 52s session 01a27457-2ad3-76f2-ab1e-603951167d12 -> 20261214-173731_seo.jsonl
+2026-12-14 17:37:31 deliver: running
+2026-12-14 17:37:33 deliver: deliver/14_india_got_no
+2026-12-14 17:37:33 deliver: ok

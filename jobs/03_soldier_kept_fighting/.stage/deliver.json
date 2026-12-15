@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-13 23:49:58",
+  "inputs": {
+    "mp4": "078df05e32b5c00b145454765e5c01d5",
+    "seo.json": "72e33168abb10833d756ebef30803929",
+    "qa.json": "ffb856a85d35f2043b853c3ed1e2029f",
+    "timeline": "7f07f200ed63cd16dd2f6a0732f0d126",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "52bd4f4428ef595cefdaf24fc734c69d"
+  },
+  "outputs": {
+    "path": "deliver/03_soldier_kept_fighting/03_soldier_kept_fighting.mp4",
+    "mp4": "078df05e32b5c00b145454765e5c01d5"
+  },
+  "note": ""
+}

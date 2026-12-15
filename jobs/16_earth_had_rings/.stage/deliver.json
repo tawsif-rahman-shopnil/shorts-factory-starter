@@ -1,0 +1,19 @@
+{
+  "stage": "deliver",
+  "ok": true,
+  "at": "2026-12-14 18:48:39",
+  "inputs": {
+    "mp4": "c55cc8fa5ee55f0ada6f10500b66c940",
+    "seo.json": "f01b0f62a98ab8229fe1a5bdb3366c31",
+    "qa.json": "3be86fe206342d0fe8f28f85e176f0ff",
+    "timeline": "a00094525a2bab44dc46d0200fa1fd4f",
+    "loud_copy": false,
+    "sfx": false,
+    "deliver.py": "de7a143424428d1ab3905443c3d30bb6"
+  },
+  "outputs": {
+    "path": "deliver/16_earth_had_rings/16_earth_had_rings.mp4",
+    "mp4": "c55cc8fa5ee55f0ada6f10500b66c940"
+  },
+  "note": ""
+}

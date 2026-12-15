@@ -1,0 +1,25 @@
+{
+ "mp4": "1de63df606940261207bd543f849c1f6",
+ "hard": [],
+ "warn": [],
+ "info": {
+  "audio": {
+   "packets_identical": 2700,
+   "voice_packets": 2700,
+   "pcm_md5_mp4": "5b03d5fd70d688610a59aed5cc17ccc6",
+   "video_s": 70.5,
+   "voice_s": 70.48,
+   "end_diff_frames": 0.6,
+   "frames": 2115
+  },
+  "sync_ms": {
+   "max_abs": 13.3,
+   "mean": -2.9
+  },
+  "loudness": {
+   "lufs": -16.6,
+   "peak_dbfs": -0.4
+  }
+ },
+ "sheet": "c4c8c4c10ab24de01179d12cea411791"
+}

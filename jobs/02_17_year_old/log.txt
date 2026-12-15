@@ -1,0 +1,136 @@
+2026-12-13 06:34:04 FAIL ingest: no voice file for job 02: put it in inbox/ as 02.mp3, or generate it with ElevenLabs (making a voice with ElevenLabs spends credit; the person must agree first: set "tts": {"consent": true} in config.json)
+2026-12-13 07:08:19 voice: ElevenLabs TTS eleven_v3 voice bAflOx3qWJ0dSskWpOUH 767 chars (balance unknown (the key may not read the balance))
+2026-12-13 07:08:42 voice: wrote inbox/02.mp3 (959677 bytes, md5 fc366c2ddc1a0df8aeb8dc876e8d9372) in 23s, timestamps yes
+2026-12-13 07:08:49 ingest: running
+2026-12-13 07:08:49 ingest: voice.mp3 mp3 44100 Hz 1 ch 59.920 s md5 fc366c2ddc1a0df8aeb8dc876e8d9372
+2026-12-13 07:08:49 ingest: ok
+2026-12-13 07:08:49 align: running
+2026-12-13 07:08:49 align (elevenlabs_tts): 132 words, 55 captions, 2 CAPWIDE warnings, 0 notes
+2026-12-13 07:08:49 align: ok
+2026-12-13 07:23:00 plan: running
+2026-12-13 07:23:00 headless: claude -p for plan
+2026-12-13 07:23:55 headless plan: exit 0 in 55s session f08ccd57-2dd6-4720-b829-669ba2d38804 -> 20261213-072355_plan.json
+2026-12-13 07:23:55 plan: running
+2026-12-13 07:23:55 plan: ok
+2026-12-13 07:23:55 build: running
+2026-12-13 07:23:55 headless: claude -p for build
+2026-12-13 07:24:15 headless build: exit 0 in 20s session d1371359-db08-4330-b379-9f1ae277c1a9 -> 20261213-072415_build.json
+2026-12-13 07:24:15 build: running
+2026-12-13 07:24:15 build: waiting for the agent
+2026-12-13 07:26:04 redo from plan
+2026-12-13 07:26:04 plan: running
+2026-12-13 07:26:04 plan: ok
+2026-12-13 07:26:04 build: running
+2026-12-13 07:26:04 build: waiting for the agent
+2026-12-13 07:27:06 build: running
+2026-12-13 07:27:06 headless: claude -p for build
+2026-12-13 07:45:59 build: running
+2026-12-13 07:45:59 build: ok
+2026-12-13 07:46:09 headless build: exit 0 in 1143s session aae4dce2-845e-4f35-b76d-97b1a98835ba -> 20261213-074609_build.json
+2026-12-13 07:46:09 gates: running
+2026-12-13 07:47:40 gates: 16 hard, 14 warnings, 75 probe stills -> gates_report.md
+2026-12-13 07:47:40 FAIL gates: 16 hard gate failures (COPLANAR, PROPVIS) - see jobs/02_17_year_old/gates_report.md; back to build
+2026-12-13 07:53:12 gates: running
+2026-12-13 07:53:41 gates: running
+2026-12-13 07:55:06 gates: 16 hard, 14 warnings, 75 probe stills -> gates_report.md
+2026-12-13 07:55:06 FAIL gates: 16 hard gate failures (COPLANAR, PROPVIS) - see jobs/02_17_year_old/gates_report.md; back to build
+2026-12-13 07:55:06 gates failed: headless build fix 1
+2026-12-13 07:55:06 headless: claude -p for build
+2026-12-13 07:56:56 build: running
+2026-12-13 07:56:56 build: ok
+2026-12-13 07:56:56 gates: running
+2026-12-13 07:58:21 gates: 1 hard, 14 warnings, 75 probe stills -> gates_report.md
+2026-12-13 07:58:21 FAIL gates: 1 hard gate failures (COPLANAR) - see jobs/02_17_year_old/gates_report.md; back to build
+2026-12-13 07:58:39 build: running
+2026-12-13 07:58:39 build: ok
+2026-12-13 07:58:39 gates: running
+2026-12-13 07:59:58 gates: 0 hard, 14 warnings, 75 probe stills -> gates_report.md
+2026-12-13 07:59:58 gates: ok
+2026-12-13 08:00:05 headless build: exit 0 in 299s session f9e7ba35-f534-4efc-83fe-3c2c41a5c1d9 -> 20261213-080005_build.json
+2026-12-13 08:00:05 stills: running
+2026-12-13 08:00:30 headless: claude -p for stills
+2026-12-13 08:01:29 build: running
+2026-12-13 08:01:29 build: ok
+2026-12-13 08:01:29 gates: running
+2026-12-13 08:02:47 gates: 0 hard, 13 warnings, 75 probe stills -> gates_report.md
+2026-12-13 08:02:47 gates: ok
+2026-12-13 08:02:47 stills: running
+2026-12-13 08:03:12 stills: waiting for the agent
+2026-12-13 08:03:25 stills: running
+2026-12-13 08:03:25 stills: ok
+2026-12-13 08:03:29 headless stills: exit 0 in 179s session 80dc07cc-1950-4f12-8da8-dbe97f8efe86 -> 20261213-080329_stills.json
+2026-12-13 08:03:29 render: running
+2026-12-13 08:03:34 render: 1798 frames, 0 kept, 1798 to render (first render)
+2026-12-13 08:04:34 render: 1798 frames in 1.0 min (1794 frames/min, 10 workers)
+2026-12-13 08:04:34 render: ok
+2026-12-13 08:04:34 mux: running
+2026-12-13 08:04:58 mux: AUDIO  PASS  1 audio stream (mp3), 2295/2295 packets identical to the voice, decoded PCM identical (md5 e8d565cda93c08dadc1e7720fe5f367a)
+2026-12-13 08:04:58 mux: LENGTH PASS  video 59.9333 s (1798 frames) vs voice 59.92 s: 0.4 frames
+2026-12-13 08:04:58 mux: ok
+2026-12-13 08:04:58 qa: running
+2026-12-13 08:05:06 headless: claude -p for qa
+2026-12-13 08:05:52 redo from gates
+2026-12-13 08:05:52 build: running
+2026-12-13 08:05:52 build: ok
+2026-12-13 08:05:52 gates: running
+2026-12-13 08:07:12 gates: 0 hard, 13 warnings, 75 probe stills -> gates_report.md
+2026-12-13 08:07:12 gates: ok
+2026-12-13 08:07:12 stills: running
+2026-12-13 08:07:38 stills: waiting for the agent
+2026-12-13 08:07:51 stills: running
+2026-12-13 08:07:51 stills: ok
+2026-12-13 08:07:51 render: running
+2026-12-13 08:07:55 render: 1798 frames, 1527 kept, 271 to render (271 frames changed state)
+2026-12-13 08:08:36 render: 271 frames in 0.7 min (406 frames/min, 9 workers)
+2026-12-13 08:08:36 render: ok
+2026-12-13 08:08:36 mux: running
+2026-12-13 08:09:00 mux: AUDIO  PASS  1 audio stream (mp3), 2295/2295 packets identical to the voice, decoded PCM identical (md5 e8d565cda93c08dadc1e7720fe5f367a)
+2026-12-13 08:09:00 mux: LENGTH PASS  video 59.9333 s (1798 frames) vs voice 59.92 s: 0.4 frames
+2026-12-13 08:09:00 mux: ok
+2026-12-13 08:09:00 qa: running
+2026-12-13 08:09:08 qa: waiting for the agent
+2026-12-13 08:09:28 qa: running
+2026-12-13 08:09:28 qa: ok
+2026-12-13 08:09:33 headless qa: exit 0 in 268s session ed515257-4017-45c1-a7c1-7d3179c9bde0 -> 20261213-080933_qa.json
+2026-12-13 08:09:33 headless: claude -p for seo
+2026-12-13 08:09:50 seo: running
+2026-12-13 08:09:50 seo: title "আকাশ থেকে পড়েও বেঁচে গেল 17 বছরের মেয়ে | Juliane Koepcke" (58 chars), 4 hashtags, 12 tags, 0 warnings
+2026-12-13 08:09:50 seo: ok
+2026-12-13 08:09:53 headless seo: exit 0 in 19s session 4e55a755-bfe8-494b-b7d9-ea4c0d3b714b -> 20261213-080953_seo.json
+2026-12-13 08:09:53 deliver: running
+2026-12-13 08:09:55 deliver: deliver/02_17_year_old
+2026-12-13 08:09:55 deliver: ok
+2026-12-13 12:06:03 qa: running
+2026-12-13 12:06:03 FAIL qa: command failed (1): ffprobe -v error -show_entries stream=index,codec_type,codec_name,nb_frames,duration,width,height,pix_fmt,r_frame_rate,sample_rate,channels -show_entries format=duration -of json /Users/74w51f/Downloads/shorts-factory-starter/jobs/02_17_year_old/out/02_17_year_old.mp4
+{
+
+}
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x74af038000] moov atom not found
+/Users/74w51f/Downloads/shorts-factory-starter/jobs/02_17_year_old/out/02_17_year_old.mp4: Invalid data found when processing input
+
+2026-12-13 23:39:03 build: running
+2026-12-13 23:39:03 build: ok
+2026-12-13 23:39:03 gates: running
+2026-12-13 23:40:28 gates: 0 hard, 13 warnings, 75 probe stills -> gates_report.md
+2026-12-13 23:40:28 gates: ok
+2026-12-13 23:40:28 stills: running
+2026-12-13 23:40:55 headless: claude -p for stills
+2026-12-13 23:41:22 stills: running
+2026-12-13 23:41:22 stills: ok
+2026-12-13 23:41:27 headless stills: exit 0 in 32s session 94436caa-da6b-41c1-bd53-37ba93dbb78c -> 20261213-234127_stills.json
+2026-12-13 23:41:27 render: running
+2026-12-13 23:41:31 render: 1798 frames, 0 kept, 1798 to render (set files changed)
+2026-12-13 23:42:31 render: 1798 frames in 1.0 min (1794 frames/min, 10 workers)
+2026-12-13 23:42:31 render: ok
+2026-12-13 23:42:31 mux: running
+2026-12-13 23:42:59 mux: AUDIO  PASS  1 audio stream (mp3), 2295/2295 packets identical to the voice, decoded PCM identical (md5 e8d565cda93c08dadc1e7720fe5f367a)
+2026-12-13 23:42:59 mux: LENGTH PASS  video 59.9333 s (1798 frames) vs voice 59.92 s: 0.4 frames
+2026-12-13 23:42:59 mux: ok
+2026-12-13 23:42:59 qa: running
+2026-12-13 23:43:07 headless: claude -p for qa
+2026-12-13 23:43:26 qa: running
+2026-12-13 23:43:26 qa: ok
+2026-12-13 23:43:29 headless qa: exit 0 in 22s session 8c1deb5d-79ea-4220-837e-e230684e30ba -> 20261213-234329_qa.json
+2026-12-13 23:43:29 deliver: running
+2026-12-13 23:43:31 deliver: deliver/02_17_year_old
+2026-12-13 23:43:31 deliver: ok
