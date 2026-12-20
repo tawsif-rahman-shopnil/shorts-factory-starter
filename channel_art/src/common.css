@@ -1,6 +1,0 @@
-@font-face{font-family:BN;src:url(bn900.woff2) format('woff2');font-weight:900;unicode-range:U+0980-09FF,U+200C-200D,U+25CC}
-@font-face{font-family:BN;src:url(bnlat900.woff2) format('woff2');font-weight:900}
-@font-face{font-family:AB;src:url(archivo.woff2) format('woff2')}
-*{margin:0;padding:0;box-sizing:border-box}
-html,body{background:transparent;overflow:hidden}
-.ink{-webkit-text-stroke:0;paint-order:stroke fill}
