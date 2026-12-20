@@ -1,0 +1,17 @@
+{
+  "1": {
+    "format": "story",
+    "hook": "Second-person stacked-danger question: 'Imagine: at about 17,000 ft the front glass blows out... and your captain is going out the window. What do you do?' On screen: cockpit from behind two generic pilot cartoons, the left windscreen bursts outward, papers fly, hard cut to the empty seat.",
+    "visual_direction": "Borrow the reference's pace: a cut every 3-4 s and a new beat on each new danger (glass gone, captain pulled out, crew grabs him, hands going numb, more crew, landing). Date+place stamp '10 June 1990 / England' as big on-screen text over a generic airliner in a blue sky. Cockpit set built in the kit style (flat toon, ink outlines); all people are generic kit cartoons, no likeness of the real crew; names only as text. Show the captain from inside only (legs and the crew's arms around his waist, wind streaks, frost on the frame), never gore. Number text moments: '87', '17,000 ft', '5 months', '84 / 90 screws' with a wrong-size vs right-size screw comparison. Landing beat: wide shot of the plane on a runway, calm light. End on a close-up of hands holding on, last line as text.",
+    "reference": [
+      "https://www.youtube.com/watch?v=scSAHCWt7tw",
+      "https://www.youtube.com/watch?v=JTuMGOeWN94"
+    ],
+    "why": "Uses the hook pattern and aviation-survival topic behind Global Secrets' top two videos (26.2 M and 6.6 M views) and fits our channel's best performers, all real survival stories (Yamaguchi 1186, Koepcke 818).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/British_Airways_Flight_5390",
+      "https://skybrary.aero/index.php/accidents-and-incidents/ba11-en-route-didcot-uk-1990",
+      "https://aviation-safety.net/wikibase/326018"
+    ]
+  }
+}

@@ -4,7 +4,7 @@ For each `## N. Title`: jobs/<NN_slug>/script.txt holds only the lines of its **
 holds number, title, slug and story type (from the `# SECTION` above it). Existing job.json keys the person or the
 agent added (story, sfx, loud_copy, ...) are kept. A changed script is rewritten and reported."""
 import json, re
-from .common import JOBS, INBOX, SCRIPTS_MD, AUDIO_EXT
+from .common import JOBS, INBOX, SCRIPTS_MD, SCRIPTS_GENERATED, BRIEFS_GENERATED, AUDIO_EXT
 
 TYPES = {'REAL STORY': 'Real Story', 'WHAT IF': 'What If', 'WHY': 'Why', 'HOW': 'How'}
 STOP = set('the a an who of and if to from for on in at its it just did do does is are was how why what your you can t s it s'.split())
@@ -82,8 +82,28 @@ def pair(jobs_by_num):
     return pairs, unmatched, conflicts
 
 
+def all_entries():
+    """entries from the 40-scripts file plus scripts adopted from `factory.py ideas`; numbers must be unique across both"""
+    entries, problems = [], []
+    for path in (SCRIPTS_MD, SCRIPTS_GENERATED):
+        if path.exists():
+            e, p = parse(path.read_text(encoding='utf-8'))
+            entries += e
+            problems += [f'{path.name}: {x}' for x in p]
+    nums = [e['num'] for e in entries]
+    for n in sorted(set(nums)):
+        if nums.count(n) > 1 and not any(f'script number {n} ' in x for x in problems):
+            problems.append(f'script number {n} appears {nums.count(n)} times across the scripts files')
+    return entries, problems
+
+
+def briefs():
+    return json.loads(BRIEFS_GENERATED.read_text(encoding='utf-8')) if BRIEFS_GENERATED.exists() else {}
+
+
 def cmd_jobs(args=None):
-    entries, problems = parse(SCRIPTS_MD.read_text(encoding='utf-8'))
+    entries, problems = all_entries()
+    brief_by_num = briefs()
     JOBS.mkdir(exist_ok=True)
     existing = {int(p.name[:2]): p for p in JOBS.iterdir() if p.is_dir() and re.match(r'\d\d_', p.name)}
     made, changed = 0, []
@@ -105,6 +125,8 @@ def cmd_jobs(args=None):
         meta.update({'id': jid, 'number': e['num'], 'title': e['title'], 'slug': jid.split('_', 1)[1], 'type': e['type']})
         if e['num'] in KNOWN_STORY:
             meta.setdefault('story', KNOWN_STORY[e['num']])
+        if str(e['num']) in brief_by_num:
+            meta.setdefault('brief', brief_by_num[str(e['num'])])
         meta.setdefault('sfx', False)
         meta.setdefault('loud_copy', False)
         jp.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + '\n')

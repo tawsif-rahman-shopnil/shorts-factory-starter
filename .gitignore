@@ -3,3 +3,40 @@
 /.remotion/
 /studio/node_modules/
 .DS_Store
+__pycache__/
+
+# Generated output stays on disk, never in git:
+#   deliver/  finished videos, captions, SEO and upload records
+#   jobs/     per-job voice copies, timings, stills, renders and agent logs
+#   inbox/    voiceovers (from ElevenLabs or recorded)
+/deliver/
+/jobs/
+/inbox/*
+!/inbox/.keep
+
+# Any video or audio file, wherever it is made (renders, research, tutorial)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.flac
+# ...except the studio's own sound-effect library and the bundled example story's voice
+!/studio/public/sfx/**
+!/studio/public/yamaguchi/voice.mp3
+
+# Research downloads (reference audio for --transcribe)
+/research/*/media/
+
+# Secrets never belong here (tokens live in ~/.config/shorts-factory/)
+.env
+*.env
+client_secret*.json
+*_token.json
+cookies.txt

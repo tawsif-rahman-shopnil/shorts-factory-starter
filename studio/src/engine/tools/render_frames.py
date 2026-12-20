@@ -6,7 +6,8 @@ loses at most one sub-chunk. Run two workers on separate ranges (2-core sandbox)
   python3 src/engine/tools/render_frames.py ~/bundle_<id> out/frames_<v> 1300 2598 &
 Poll in the foreground (sleep <= 9.5 min) until both print 'complete'. ~2.6 s/frame/worker at 1080x1920.
 Re-render a range after a fix: delete those frames, re-bundle, run a worker on that range."""
-import sys, os, re, subprocess, time
+import sys, os, re, shutil, subprocess, time
+NPX = shutil.which('npx') or 'npx'      # npx.cmd on Windows needs its full path
 bundle, D, a, b = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]); ch = int(sys.argv[5]) if len(sys.argv) > 5 else 120
 os.makedirs(D, exist_ok=True)
 # REMOTION_BROWSER: optional browser path (unset = Remotion's own browser). REMOTION_GL: angle on a Mac, swangle elsewhere by default.
@@ -24,7 +25,7 @@ while True:
     s = miss[0]; e = s
     while e + 1 <= b and e + 1 - s < ch and (e + 1) not in H: e += 1
     t = time.time()
-    r = subprocess.run(['npx', 'remotion', 'render', bundle, 'Video', D, '--sequence', '--image-format=jpeg', '--jpeg-quality=94', '--concurrency=1', f'--gl={GL}',
+    r = subprocess.run([NPX, 'remotion', 'render', bundle, 'Video', D, '--sequence', '--image-format=jpeg', '--jpeg-quality=94', '--concurrency=1', f'--gl={GL}',
                         *BROWSER, f'--frames={s}-{e}', '--timeout=600000', '--log=error'], capture_output=True, text=True)
     print(f'{time.strftime("%T")} frames {s}-{e} rc={r.returncode} {time.time() - t:.0f}s', (r.stderr or '')[-300:].strip(), flush=True)
     if r.returncode != 0: time.sleep(5)

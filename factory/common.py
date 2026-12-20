@@ -6,6 +6,31 @@ import hashlib, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+SECRETS = Path.home() / '.config' / 'shorts-factory'
+
+
+def load_secrets():
+    """read KEY=value lines (an `export ` prefix and quotes allowed) from ~/.config/shorts-factory/*.env into the
+    environment, never over a value already set. Keys stay outside this folder, so git can never pick them up."""
+    if not SECRETS.is_dir():
+        return
+    for f in sorted(SECRETS.glob('*.env')):
+        try:
+            lines = f.read_text(encoding='utf-8').splitlines()
+        except OSError:
+            continue
+        for line in lines:
+            line = line.strip()
+            if not line or line.startswith('#') or '=' not in line:
+                continue
+            k, v = line.removeprefix('export ').split('=', 1)
+            k, v = k.strip(), v.strip().strip('"').strip("'")
+            if re.fullmatch(r'[A-Z][A-Z0-9_]*', k) and v and not os.environ.get(k):
+                os.environ[k] = v
+
+
+load_secrets()
 STARTER = ROOT / 'starter'
 STUDIO = ROOT / 'studio'
 JOBS = ROOT / 'jobs'
@@ -13,6 +38,9 @@ INBOX = ROOT / 'inbox'
 DELIVER = ROOT / 'deliver'
 WORK = ROOT / 'work'          # bundles, frames, scratch renders (kept outside /tmp)
 SCRIPTS_MD = STARTER / 'scripts' / '40-shorts-scripts-bangla.md'
+SCRIPTS_GENERATED = STARTER / 'scripts' / 'generated-scripts-bangla.md'   # scripts adopted from `factory.py ideas`
+BRIEFS_GENERATED = STARTER / 'scripts' / 'generated-briefs.json'          # job number -> format / visual brief
+RESEARCH = ROOT / 'research'  # link research, channel analytics and script ideas
 PY = sys.executable           # factory.py re-executes itself inside .venv when it exists
 
 STAGES = ['ingest', 'align', 'plan', 'build', 'gates', 'stills', 'render', 'mux', 'qa', 'seo', 'deliver']
@@ -51,7 +79,17 @@ def md5_tree(d, pattern='*'):
     return h.hexdigest()
 
 
+def exe(cmd):
+    """on Windows, npx / npm / claude are .cmd or .exe files that subprocess finds only by full path"""
+    if os.name == 'nt' and cmd and not os.path.isabs(str(cmd[0])):
+        found = shutil.which(str(cmd[0]))
+        if found:
+            return [found, *cmd[1:]]
+    return list(cmd)
+
+
 def run(cmd, cwd=None, env=None, check=True, capture=True, timeout=None):
+    cmd = exe(cmd)
     e = os.environ.copy()
     if env:
         e.update(env)

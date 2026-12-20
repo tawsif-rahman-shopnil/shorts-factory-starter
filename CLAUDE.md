@@ -28,6 +28,11 @@ Read `script.txt`, `words.json` and `align_report.md`. Write these sections:
 - `## Hook`: what the first 2-3 s show.
 - `## Beats`: one line per beat, `- [name] start-end s "first words..." - what we see`. Cut every 3-6 s; put a cut on each new idea, place or date. Each beat gets one clear subject.
 - `## People`: every character, all of them generic kit cartoons. Real public figures appear only on posters, ballots or text.
+- `## Brief` (only when job.json has `brief`, from `factory.py ideas`): how this plan follows the brief's `format`, `hook` and `visual_direction`, which borrow what works in the reference videos (pacing, cut rate, hook pattern, on-screen text moments). Borrow the recipe, never the reference's footage, characters or look; everything is still drawn with the kits under these rules.
+
+## ideas -> research/<rid>/ideas-<n>/ (agent, before jobs exist)
+
+`factory.py research <url>` ranks a channel and writes `research/<rid>/report.md`; `factory.py analytics` writes `research/analytics/latest.md`. `factory.py ideas` gives both to the agent with `factory/prompts/ideate.md`: it writes `analysis.md`, `scripts.md` (the 40-scripts format) and `briefs.json`, checked by `factory.py ideas --check <folder>`. `factory.py adopt <folder>` appends the scripts to `starter/scripts/generated-scripts-bangla.md`, stores the briefs in `generated-briefs.json` and makes the jobs. `factory.py auto <url>` runs research, analytics, ideas, adopt, voice, run and (with `--upload`) the uploaders in one go. Script facts must be checked; a script never copies the reference's words.
 
 ## build -> studio/src/videos/<story>/
 

@@ -9,7 +9,7 @@
 usage (any story folder, e.g. a scratch copy):  python3 -m factory.gates --story _scratch_seed"""
 import json, math, os, re, shutil, subprocess, sys
 from pathlib import Path
-from .common import STUDIO, WORK, StageFail, md5_file, md5_tree, run
+from .common import STUDIO, WORK, StageFail, exe, md5_file, md5_tree, run
 from .captions import read_timeline
 
 PROBE_EXP = 'probe+void+noink+nobloom+nograde+nonoise+notone+nocolour+nolens'
@@ -20,7 +20,7 @@ TIMING_TOL = 0.1         # timeline words vs words.json
 
 def ts_gates(story, out_json):
     Path(out_json).unlink(missing_ok=True)   # never read a stale result
-    r = subprocess.run(['npx', 'tsx', '--tsconfig', f'src/videos/{story}/tsconfig.json', 'src/engine/check/gates.ts'], cwd=STUDIO,
+    r = subprocess.run(exe(['npx', 'tsx', '--tsconfig', f'src/videos/{story}/tsconfig.json', 'src/engine/check/gates.ts']), cwd=STUDIO,
                        env={**os.environ, 'SF_GATES_JSON': str(out_json), 'SF_STORY': story}, capture_output=True, text=True, timeout=3600)
     if not Path(out_json).exists():
         raise StageFail(f'gates.ts did not run:\n{(r.stdout + r.stderr)[-3000:]}')

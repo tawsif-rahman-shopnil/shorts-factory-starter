@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Upload and schedule verified shorts-factory exports as Facebook Reels."""
 import argparse
-import fcntl
 import json
 import math
 import os
@@ -20,7 +19,15 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from warnings import catch_warnings, simplefilter
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from factory.boot import WINDOWS, relaunch
+relaunch(Path(__file__).resolve().parent)
 from factory.common import ROOT, StageFail, all_jobs, md5_file, need, run
+
+if WINDOWS:
+    import msvcrt
+else:
+    import fcntl
 
 DEFAULT_PAGE_ID = '61597389759989'
 DEFAULT_API_VERSION = 'v27.0'
@@ -344,8 +351,12 @@ def lock_job(job):
     lock_path = job.delivered_video.with_name('.facebook-upload.lock')
     with lock_path.open('a') as lock:
         try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError:
+            if WINDOWS:
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError if WINDOWS else BlockingIOError:   # Windows: the byte is locked by another run
             raise StageFail(f'Another Facebook operation is already running for {job.id}.') from None
         yield
 

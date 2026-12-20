@@ -5,7 +5,7 @@ Re-render only what changed: frame_state.ts hashes each frame's state (camera, c
 the set files (engine render code, kits, characters, the story's set.tsx and look.ts, public assets) are hashed together.
 A changed set hash re-renders the whole job; otherwise only frames whose state hash changed are deleted and rendered again.
 The new state is written BEFORE rendering (after stale frames are deleted), so a stopped run resumes without waste."""
-import json, math, os, shutil, subprocess, time
+import json, math, os, shutil, subprocess, sys, time
 from pathlib import Path
 from .common import STUDIO, StageFail, md5_file, md5_tree, run, config
 from .captions import read_timeline
@@ -124,7 +124,7 @@ def run_stage(job):
         for a, z in ranges:
             lf = open(job.work / f'render_{a:05d}.log', 'a')
             logs.append(lf)
-            procs.append(subprocess.Popen([os.environ.get('SF_PY', 'python3'), 'src/engine/tools/render_frames.py', str(b), str(frames_dir(job)), str(a), str(z), '60'],
+            procs.append(subprocess.Popen([os.environ.get('SF_PY', sys.executable), 'src/engine/tools/render_frames.py', str(b), str(frames_dir(job)), str(a), str(z), '60'],
                                           cwd=STUDIO, stdout=lf, stderr=subprocess.STDOUT))
         from .mux import frame_files
         last = 0

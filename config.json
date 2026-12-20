@@ -42,7 +42,7 @@
     ],
     "model": null,
     "timeout_s": 7200,
-    "gate_fixes": 2
+    "gate_fixes": 4
   },
   "loud_warn_lufs": -20,
   "prefer_tts_timestamps": true,

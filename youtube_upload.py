@@ -10,6 +10,7 @@
                                                           every delivered, not-yet-uploaded job, scheduled one per 24 h
   python3 youtube_upload.py schedule --all --start "2026-12-13 19:30" --every 24
                                                           move release times of uploaded videos (no re-upload)
+  python3 youtube_upload.py link 02 VIDEO_ID              record a video already on YouTube for job 02 (no upload)
   python3 youtube_upload.py forget 02                     after deleting a failed upload in Studio, allow a new upload
   python3 youtube_upload.py update 02                     push changed SEO (title/description/tags) to an uploaded video
 
@@ -31,9 +32,9 @@ import argparse, datetime as dt, hashlib, json, os, re, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-VENV_PY = ROOT / '.venv' / 'bin' / 'python'
-if VENV_PY.exists() and Path(sys.prefix).resolve() != (ROOT / '.venv').resolve() and not os.environ.get('SF_NO_VENV'):
-    os.execv(str(VENV_PY), [str(VENV_PY), *sys.argv])
+sys.path.insert(0, str(ROOT))
+from factory.boot import relaunch
+relaunch(ROOT)
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -216,6 +217,19 @@ def verify_mp4(jid, mp4):
         raise Stop(f'{mp4} is not the file that passed delivery (md5 differs); re-run `python3 factory.py run {jid[:2]}`')
 
 
+def find_recent_upload(yt, title, since):
+    """the id of a video on this channel with this exact title, uploaded after `since` (UTC datetime), else None"""
+    ch = yt.channels().list(part='contentDetails', mine=True).execute()['items'][0]
+    pl = ch['contentDetails']['relatedPlaylists']['uploads']
+    items = yt.playlistItems().list(part='snippet', playlistId=pl, maxResults=25).execute().get('items', [])
+    for it in items:
+        sn = it['snippet']
+        when_up = dt.datetime.strptime(sn['publishedAt'][:19], '%Y-%m-%dT%H:%M:%S')
+        if sn['title'] == title and when_up >= since:
+            return sn['resourceId']['videoId']
+    return None
+
+
 def upload_one(yt, jid, c, publish_at=None, dry=False):
     from googleapiclient.http import MediaFileUpload
     d = DELIVER / jid
@@ -234,8 +248,18 @@ def upload_one(yt, jid, c, publish_at=None, dry=False):
     verify_mp4(jid, mp4)
     req = yt.videos().insert(part='snippet,status', body=body, notifySubscribers=True,
                              media_body=MediaFileUpload(str(mp4), mimetype='video/mp4', chunksize=8 * 1024 * 1024, resumable=True))
-    resp = execute_upload(req)
-    vid = resp['id']
+    started = dt.datetime.utcnow() - dt.timedelta(minutes=2)
+    try:
+        vid = execute_upload(req)['id']
+    except Exception as e:
+        # a retried final chunk can answer 409 alreadyExists after YouTube already stored the video:
+        # find that upload instead of failing (and instead of uploading it a second time on the next run)
+        if api_error(e)[1] != 'alreadyExists':
+            raise
+        vid = find_recent_upload(yt, snippet['title'], started)
+        if not vid:
+            raise
+        print(f'  YouTube answered "already exists"; the upload went through as {vid}')
     rec = {'video_id': vid, 'url': f'https://youtube.com/shorts/{vid}', 'uploaded_at': time.strftime('%Y-%m-%d %H:%M:%S'),
            'privacy': status['privacyStatus'], 'publish_at': publish_at, 'mp4_md5': md5(mp4), 'seo_md5': seo_md5,
            'title': snippet['title'], 'captions_id': None}
@@ -326,6 +350,31 @@ def cmd_captions(a):
     print(f'[{jid}] captions uploaded'); return 0
 
 
+def cmd_link(a):
+    """record a video that is already on YouTube (uploaded, but the run stopped before saving youtube.json)"""
+    c = cfg(); jid = find(a.job)
+    if state(jid): raise Stop(f'{jid} already has a YouTube record: {state(jid)["url"]}')
+    d = DELIVER / jid; mp4 = d / f'{jid}.mp4'
+    snippet, _, seo_md5 = metadata(jid, c)
+    try:
+        items = service().videos().list(part='snippet,status', id=a.video_id).execute().get('items', [])
+    except Exception as e:
+        quota_stop(e)
+    if not items: raise Stop(f'no video {a.video_id} on this channel')
+    v = items[0]
+    if v['snippet']['title'] != snippet['title'] and not a.force:
+        raise Stop(f'title on YouTube "{v["snippet"]["title"]}" differs from {jid}\'s "{snippet["title"]}"; add --force if it is the right video')
+    st = v['status']
+    rec = {'video_id': a.video_id, 'url': f'https://youtube.com/shorts/{a.video_id}', 'uploaded_at': v['snippet']['publishedAt'],
+           'privacy': st['privacyStatus'], 'publish_at': st.get('publishAt'), 'mp4_md5': md5(mp4), 'seo_md5': seo_md5,
+           'title': v['snippet']['title'], 'captions_id': None, 'linked': True}
+    (d / 'youtube.json').write_text(json.dumps(rec, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(f'[{jid}] linked to {rec["url"]} ({st["privacyStatus"]}' + (f', publishes {st["publishAt"]} UTC' if st.get('publishAt') else '') + ')')
+    if c['captions'] and (d / f'{jid}.srt').exists():
+        print(f'  captions are not uploaded yet: python3 youtube_upload.py captions {jid[:2]}')
+    return 0
+
+
 def cmd_schedule(a):
     """set (or move) release times of uploaded, not-yet-public videos: one per --every hours from --start, in job order"""
     c = cfg()
@@ -395,12 +444,14 @@ def main(argv):
     sc.add_argument('job', nargs='?'); sc.add_argument('--all', action='store_true')
     sc.add_argument('--start', required=True); sc.add_argument('--every', type=float, default=24.0)
     sc.add_argument('--dry-run', action='store_true')
+    l = sub.add_parser('link', help='record a video already on YouTube for a job (no upload)')
+    l.add_argument('job'); l.add_argument('video_id'); l.add_argument('--force', action='store_true')
     f = sub.add_parser('forget', help='after deleting a failed upload in YouTube Studio, allow uploading the job again'); f.add_argument('job')
     a = ap.parse_args(argv)
     if a.cmd == 'upload' and not (a.job or a.all):
         ap.error('upload needs a job number or --all')
     try:
-        return {'login': cmd_login, 'list': cmd_list, 'upload': cmd_upload, 'update': cmd_update, 'captions': cmd_captions, 'forget': cmd_forget, 'schedule': cmd_schedule}[a.cmd](a)
+        return {'login': cmd_login, 'list': cmd_list, 'upload': cmd_upload, 'update': cmd_update, 'captions': cmd_captions, 'forget': cmd_forget, 'link': cmd_link, 'schedule': cmd_schedule}[a.cmd](a)
     except Stop as e:
         print('STOP:', e); return 1
 

@@ -1,0 +1,11 @@
+# shorts-factory Python dependencies (Python 3.10 or newer; install into .venv, see README "Setup")
+numpy
+Pillow
+# research: reads video, channel and profile links on YouTube, TikTok, Facebook, Instagram, X and more
+yt-dlp[default]
+# YouTube upload + analytics
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+# optional: local transcripts for reference videos without subtitles (research --transcribe)
+# faster-whisper
