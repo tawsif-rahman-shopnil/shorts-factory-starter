@@ -7,7 +7,9 @@
   python3 youtube_upload.py upload 02                     upload as private (default) with title, description, tags, captions
   python3 youtube_upload.py upload 02 --privacy public
   python3 youtube_upload.py upload --all --start "2026-12-15 18:00" --every 24
-                                                          every delivered, not-yet-uploaded job, scheduled one per 24 h
+                                                          every delivered, not-yet-uploaded job, one per day from --start;
+                                                          days that already have a video on the channel are skipped,
+                                                          and a job whose title is already on the channel is linked, not re-uploaded
   python3 youtube_upload.py schedule --all --start "2026-12-13 19:30" --every 24
                                                           move release times of uploaded videos (no re-upload)
   python3 youtube_upload.py link 02 VIDEO_ID              record a video already on YouTube for job 02 (no upload)
@@ -25,7 +27,8 @@ What it sends, from deliver/<id>/:
                made for kids: no; AI disclosure (containsSyntheticMedia) from config, default false: the cartoons are
                not realistic and no real person's voice or likeness is imitated - set it true if your use differs.
 
-State: deliver/<id>/youtube.json (video id, URL, what was sent). A job that has it is never uploaded twice.
+State: deliver/<id>/youtube.json (video id, URL, what was sent). A job that has it is never uploaded twice;
+before uploading, the channel itself is checked for the same title too (so a lost or forgotten record can't cause a copy).
 Secrets: the OAuth client file and token live in ~/.config/shorts-factory/, never in this folder.
 Quota (Dec 2026): 100 uploads/day per project; a caption upload costs 400 of 10,000 daily units (~25/day)."""
 import argparse, datetime as dt, hashlib, json, os, re, sys, time
@@ -230,6 +233,68 @@ def find_recent_upload(yt, title, since):
     return None
 
 
+def channel_videos(yt):
+    """every video on the signed-in channel: [{id, title, privacy, when}] where `when` is the release time
+    (UTC ISO: publishAt for a scheduled video, else publishedAt)"""
+    try:
+        pl = yt.channels().list(part='contentDetails', mine=True).execute()['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+        ids, tok = [], None
+        while True:
+            r = yt.playlistItems().list(part='contentDetails', playlistId=pl, maxResults=50, pageToken=tok).execute()
+            ids += [i['contentDetails']['videoId'] for i in r.get('items', [])]
+            tok = r.get('nextPageToken')
+            if not tok: break
+        out = []
+        for k in range(0, len(ids), 50):
+            for v in yt.videos().list(part='snippet,status', id=','.join(ids[k:k + 50])).execute().get('items', []):
+                st = v['status']
+                up = dt.datetime.strptime(v['snippet']['publishedAt'][:19], '%Y-%m-%dT%H:%M:%S')
+                # broken: YouTube rejected it, or it never finished processing (an upload cut off mid-file stays
+                # "uploaded" forever and never publishes)
+                broken = st.get('uploadStatus') in ('failed', 'rejected', 'deleted') or (
+                    st.get('uploadStatus') == 'uploaded' and dt.datetime.utcnow() - up > dt.timedelta(hours=6))
+                out.append({'id': v['id'], 'title': v['snippet']['title'], 'privacy': st['privacyStatus'],
+                            'when': st.get('publishAt') or v['snippet']['publishedAt'], 'scheduled': bool(st.get('publishAt')),
+                            'broken': broken, 'upload_status': st.get('uploadStatus')})
+        return out
+    except Exception as e:
+        quota_stop(e)
+
+
+def local_day(utc_iso):
+    """the calendar day (this computer's time zone) of a UTC ISO time"""
+    t = dt.datetime.strptime(utc_iso[:19], '%Y-%m-%dT%H:%M:%S').replace(tzinfo=dt.timezone.utc)
+    return t.astimezone().date()
+
+
+def busy_days(videos, skip_ids=()):
+    """days that already have a public or scheduled video (unlisted and plain private ones don't count)"""
+    return {local_day(v['when']) for v in videos if v['id'] not in skip_ids and not v.get('broken')
+            and (v['privacy'] == 'public' or (v['privacy'] == 'private' and v.get('scheduled')))}
+
+
+def free_slots(t0, n, every, taken):
+    """n publish times from t0, `every` hours apart, never on a day in `taken` (and never two on one day)"""
+    out, t, taken = [], t0, set(taken)
+    while len(out) < n:
+        day = t.replace(tzinfo=dt.timezone.utc).astimezone().date()
+        if day not in taken:
+            out.append(t.strftime('%Y-%m-%dT%H:%M:%SZ')); taken.add(day)
+        t += dt.timedelta(hours=every)
+    return out
+
+
+def write_link(jid, c, v):
+    """save youtube.json for job `jid` pointing at existing channel video v (from channel_videos or videos.list)"""
+    d = DELIVER / jid
+    _, _, seo_md5 = metadata(jid, c)
+    rec = {'video_id': v['id'], 'url': f'https://youtube.com/shorts/{v["id"]}', 'uploaded_at': None,
+           'privacy': v['privacy'], 'publish_at': v['when'] if v['privacy'] == 'private' else None,
+           'mp4_md5': md5(d / f'{jid}.mp4'), 'seo_md5': seo_md5, 'title': v['title'], 'captions_id': None, 'linked': True}
+    (d / 'youtube.json').write_text(json.dumps(rec, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    return rec
+
+
 def upload_one(yt, jid, c, publish_at=None, dry=False):
     from googleapiclient.http import MediaFileUpload
     d = DELIVER / jid
@@ -293,19 +358,57 @@ def cmd_upload(a):
     todo = [j for j in ids if not state(j)]
     for j in ids:
         if state(j): print(f'[{j}] already on YouTube: {state(j)["url"]} (skipped)')
+    # Look at the channel first: a job whose title is already there is linked, never uploaded a second time,
+    # and no release lands on a day that already has a video (two Shorts on one day split the views).
+    yt = service() if (not a.dry_run or TOKEN.exists()) else None
+    videos = channel_videos(yt) if yt else []
+    if not yt:
+        print('(not signed in: dry run without the channel check)')
+    on_channel = {v['id'] for v in videos if not v.get('broken')}
+    for v in videos:
+        if v.get('broken'):
+            print(f'BROKEN on YouTube: {v["id"]} "{v["title"]}" ({v["upload_status"]}, never finished processing; it will not publish). '
+                  f'Delete it in YouTube Studio; its job is uploaded again below if it has no other copy.')
+    for j in ids:
+        if yt and state(j) and state(j)['video_id'] not in on_channel:
+            print(f'[{j}] its video {state(j)["video_id"]} is broken or no longer on the channel; '
+                  f'`python3 youtube_upload.py forget {j[:2]}` lets it be uploaded again')
+    by_title = {}
+    for v in videos:
+        if not v.get('broken'):
+            by_title.setdefault(v['title'], []).append(v)
+    fresh = []
+    for j in todo:
+        title = metadata(j, c)[0]['title']
+        same = by_title.get(title, [])
+        if not same:
+            fresh.append(j); continue
+        v = same[0]
+        print(f'[{j}] already on the channel as {v["id"]} ({v["privacy"]}, {v["when"]}): not uploading it again'
+              + (f'; {len(same)} copies with this title - delete the extra ones in YouTube Studio' if len(same) > 1 else ''))
+        if not a.dry_run:
+            write_link(j, c, v); print(f'  linked: deliver/{j}/youtube.json')
+    todo = fresh
     if not todo:
         print('nothing to upload'); return 0
+    taken = set() if a.same_day else busy_days(videos)
     times = [None] * len(todo)
     if a.publish_at:
         if len(todo) != 1: raise Stop('--publish-at is for one job; use --start/--every for several')
         times = [when(a.publish_at)]
+        if local_day(times[0]) in taken:
+            raise Stop(f'{local_day(times[0])} already has a video on the channel; pick another day (or add --same-day)')
     elif a.start:
         t0 = dt.datetime.strptime(when(a.start), '%Y-%m-%dT%H:%M:%SZ')
-        times = [(t0 + dt.timedelta(hours=a.every * k)).strftime('%Y-%m-%dT%H:%M:%SZ') for k in range(len(todo))]
+        times = free_slots(t0, len(todo), a.every, taken)
+        skipped = sorted(d for d in taken if local_day(when(a.start)) <= d <= local_day(times[-1]))
+        if skipped:
+            print(f'skipping {len(skipped)} day(s) that already have a video: ' + ', '.join(str(d) for d in skipped))
+    elif dt.date.today() in taken and c['privacy'] == 'public':
+        print(f'note: today ({dt.date.today()}) already has a video on the channel; use --start to schedule instead')
     now = dt.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')
     if any(t and t <= now for t in times):
         raise Stop('a publish time is in the past (YouTube would publish at once); pick a later --start')
-    yt = None if a.dry_run else service()
     done = 0
     for j, t in zip(todo, times):
         try:
@@ -387,9 +490,10 @@ def cmd_schedule(a):
     if t0 <= now:
         raise Stop('--start is in the past (YouTube would publish at once)')
     yt = service()
-    for k, j in enumerate(ids):
+    moving = {state(j)['video_id'] for j in ids}
+    slots = free_slots(t0, len(ids), a.every, busy_days(channel_videos(yt), skip_ids=moving))
+    for j, t in zip(ids, slots):
         s = state(j)
-        t = (t0 + dt.timedelta(hours=a.every * k)).strftime('%Y-%m-%dT%H:%M:%SZ')
         status = {'privacyStatus': 'private', 'publishAt': t, 'selfDeclaredMadeForKids': bool(c['made_for_kids']),
                   'containsSyntheticMedia': bool(c['contains_synthetic_media']), 'license': c['license'], 'embeddable': bool(c['embeddable'])}
         local = dt.datetime.strptime(t, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=dt.timezone.utc).astimezone().strftime('%Y-%m-%d %H:%M')
@@ -438,6 +542,7 @@ def main(argv):
     u.add_argument('--start', help='first publish time for --all; later jobs follow every --every hours')
     u.add_argument('--every', type=float, default=24.0)
     u.add_argument('--no-captions', action='store_true'); u.add_argument('--dry-run', action='store_true')
+    u.add_argument('--same-day', action='store_true', help='allow a release on a day that already has a video')
     p = sub.add_parser('update'); p.add_argument('job'); p.add_argument('--dry-run', action='store_true')
     k = sub.add_parser('captions'); k.add_argument('job')
     sc = sub.add_parser('schedule', help='set or move release times of uploaded videos')

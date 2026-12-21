@@ -75,9 +75,11 @@ function motion(f: number, beat: Beat) {
   if (room === 'stall' && beat !== 'launch') {
     const [x,y,z] = phone;
     const press = beat === 'pin' ? r(cue.pin-16,cue.pin-7)-r(cue.entered,cue.entered+10) : tap;
+    // Both hands hold the case from behind, so no forearm crosses the lens or
+    // the glass in a phone close-up; a press only nudges the right hand.
     fx.contacts.push(
-      {who:'gramin3',side:-1,k:1,to:[x-0.095,y-0.10,z+0.055]},
-      {who:'gramin3',side:1,k:1,to:[x+0.062-0.063*press,y-0.126+(beat==='pin'?0.072:0.09)*press,z+0.058+0.025*(1-tap)]});
+      {who:'gramin3',side:-1,k:1,to:[x-0.05,y-0.09,z-0.035]},
+      {who:'gramin3',side:1,k:1,to:[x+0.035-0.02*press,y-0.10+0.02*press,z-0.035]});
   }
   return fx;
 }

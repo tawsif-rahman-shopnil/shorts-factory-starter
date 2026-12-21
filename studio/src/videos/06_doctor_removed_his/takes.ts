@@ -61,7 +61,7 @@ export const TAKES: Take[] = [
   {name: 'decision', why: 'at the frosted window, the storm behind; push in as he turns on "সিদ্ধান্ত"; ease back as the lamp clicks on', keys: [
     K(R.decision, ['rogozov', 'prop:win'], 'MS', 12, 6, 42, {push: 1.02}),
     K(t('decision', 'সিদ্ধান্ত') - 0.1, 'rogozov', 'MCU', 22, 4, 40, {move: 'dolly', lead: 0.1, dur: 1.2, push: 1.05}),
-    K(t('decision', 'আজও') - 0.2, 'rogozov', 'MS', 32, 8, 42, {move: 'arc', lead: 0.1, dur: 1.0})]},
+    K(t('decision', 'আজও') - 0.2, 'rogozov', 'MS', 16, 6, 42, {move: 'dolly', lead: 0.1, dur: 1.0})]},   // was an arc to az 32: the window wall swept through the lens (QA f1065-1110)
   {name: 'self', why: 'cap on, by the trolley; top-down on the instrument tray on "নিজেই", the blade catching the light', keys: [
     K(R.self, 'rogozovs', 'MS', 18, 6, 42, {push: 1.04}),
     K(t('self', 'নিজেই'), 'prop:tray', 'MCU', 6, 57, 42, {move: 'dolly', lead: 0.8, dur: 0.7, push: 1.015})]},

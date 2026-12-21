@@ -530,6 +530,12 @@ python3 youtube_upload.py link 41 VIDEO_ID                      # video is on Yo
 python3 youtube_upload.py forget 41                             # after deleting a failed upload in Studio
 ```
 
+**No duplicates, one video a day.** Before any upload the uploader reads your whole channel:
+- A job whose title is already on the channel is **not uploaded again**; its record is linked to the existing video instead.
+- `--start` gives each video its own day: days that already have a public or scheduled video are skipped, so two Shorts never share a day (they split each other's views). Use `--same-day` only if you really want two in one day.
+- `schedule` (moving release times) skips busy days the same way.
+- If you delete a video in YouTube Studio, `upload` tells you which job lost its video; run `forget NN` for it, then upload again.
+
 ### Facebook Reels
 
 `facebook_upload.py` uses the verified MP4s, titles, Bangla captions, and hashtags in `deliver/`. It targets your [কৌতূহলের ঝলক Facebook Page](https://www.facebook.com/profile.php?id=61597389759989). Set `FACEBOOK_PAGE_ID` when using a different Page.

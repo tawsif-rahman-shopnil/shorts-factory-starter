@@ -37,12 +37,12 @@ function pin(arm: THREE.Object3D, target: THREE.Vector3, side: number, blend: nu
   const normal = new V(side * 0.56, -1, 0);
   normal.addScaledVector(dir, -normal.dot(dir)).normalize();
   start.lerp(shoulder.clone().addScaledVector(dir, across).addScaledVector(normal, bend), blend);
-  // The cut-out rotates toward the lens. Keep the tapping forearm on the
-  // viewer's side of the glass, with its elbow outside the left bezel.
+  // Keep the reaching elbow outside the left bezel and behind the case, so
+  // the forearm never swings between the lens and the glass.
   if (side > 0 && arm.parent) {
     const elbowWorld = arm.parent.localToWorld(start.clone());
     elbowWorld.x = Math.min(elbowWorld.x, phone[0] - 0.13);
-    elbowWorld.z = Math.max(elbowWorld.z, phone[2] + 0.056);
+    elbowWorld.z = Math.min(elbowWorld.z, phone[2] - 0.04);
     start.copy(arm.parent.worldToLocal(elbowWorld));
   }
   wrist.lerp(target, blend);
